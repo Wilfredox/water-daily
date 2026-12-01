@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026年11月30日",
+    "news_date": "2026年11月29日",
+    "update_time": "2026-11-30 00:00",
+    "total_news": 9,
+    "category_count": 5,
+    "news": {
+      "防汛抗旱": [
+        {
+          "id": 1,
+          "title": "我省出台河湖健康预警实施细则橙色、红色两级预警闭环守护河湖健康生命- 湖北日报新闻客户端",
+          "source": "湖北日报传媒集团",
+          "pub_date": "2026年11月28日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05NEdTMGVIaElvclNJMXVPSTdneFNyZFliVnlHRDBFOG9Fa0xucVBTcmpRSXc0NEl1SHJQOHMzMkJFMGtwdXM0Z1JYTVQ3Sm5HSHZBeDNoNGs?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 2,
+          "title": "多线稳步推进！瑞安最大水利工程最新进展→",
+          "source": "温州新闻网",
+          "pub_date": "2026年11月29日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IbnZOamFzam1ublVjN1RhcndSN2dDQnFmN3hCTnZMTjVVaEIxMTZWT1ZodEd1cDVBNVNxLXphSVU1ZGFEYlVDT3lpZExqelliVi1XalBKek1Uc3llc0RrRldUWFBhQ3Mwa2I4RQ?oc=5"
+        },
+        {
+          "id": 3,
+          "title": "千年水利智慧与新时代江河答卷——“都江堰·江河战略论坛”在蓉召开",
+          "source": "中国金融信息网",
+          "pub_date": "2026年11月29日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DeEUxUml2WXliWld2VEw1WVFjOVEwaFhHMGFJUUhZODNJQm8xWmZDSldqN1ZrQzFubDF0aGRJMVZuUHh3VjRIZTJGVTNISmRqVVozV2RZd3FpTFVEVXBJNlU4M2VCenluMnhialpzVHRLbEQ3?oc=5"
+        }
+      ],
+      "水利工程": [
+        {
+          "id": 4,
+          "title": "广西下达2026年水库移民资金37.7亿元",
+          "source": "新浪财经",
+          "pub_date": "2026年11月29日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhR1JucU45VDlrY2pENnJXTEUtU185Y1BCT0JKREFBaHJCazI5cXotTHpFd1VVSzdhcTRBenNIT3FScTJ5MG9EVjZFVnJ6cWlQTFJNVy1pc2VGalhGU0V1RmRDbXg1WXY4MnZYRWVDWVVRb0xLbk5RRA?oc=5"
+        },
+        {
+          "id": 5,
+          "title": "蓄水池无水、供水站落灰……个别地区农村饮水工程成“摆设”，总台《财经调查》曝光→",
+          "source": "央广网",
+          "pub_date": "2026年11月29日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qLTYwcjMxWlFMS3JiSTcxYnhwMGZVUDE5WjVITzdoQ2daRTg4akxXT1JGZHltOWRSUTEwU2FZN0ozdTVTU0Ftb1Y1TWpBMFJKMDI1ZEV4QXRRUUJ5eGFCbE5OeVhONzRBYUhCY1dJajJHdw?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 6,
+          "title": "邛崃城乡供水一体化惠及两万群众 这项普及率位居全省前列",
+          "source": "Sohu",
+          "pub_date": "2026年11月28日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdlR6QUFPYkZUU0NYdWJXUi1jc3lQUDVabGtiNFRaSFNtTXB6Y092ZElncHBmb01ja0ttSWtGR0QtUmRUVjlmT0dGdk9zcWtnTlE?oc=5"
+        },
+        {
+          "id": 7,
+          "title": "鸥舞翩翩，何以淅川—— 南水北调渠首的生态答卷",
+          "source": "半月谈",
+          "pub_date": "2026年11月28日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWxJODhFYzF0Y1oteFZfYUJ0cFhMVDRXWVl6VkQ3cEM5MHRUUTVyUXJKcDBWZ0o0WDQ5RzVGZTR5b09yQjBMT05jMjV5WjFTZ3NlY0gtbTAtVkE1Q0FUNDJQS3pBNzktaXp0ZFJnaTFVNWJEcC15SVJaMmd6dWVUdVNyZ1FrOHVjcG9TRUdrT0M?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 8,
+          "title": "北京已建成16处市级“幸福河湖”",
+          "source": "新浪财经",
+          "pub_date": "2026年11月29日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaTdwdHdhQTNJZjhBaDJ3SmRpWDRPdUh2dGYtckwydUVqY1lyN0JOVDVYMzlPZzhGeGtUdVdRQUp5ejFXZmJITUFrNjFMNnJTXzBkMGg5MnVhZnRBNzNydHV2M2dyejVkWXppbmRLbDBNSUhTUWVKVlE0dl84WmZZVnJYYW5Eb3FXT200end2ZjNGTktVRHZJdg?oc=5"
+        },
+        {
+          "id": 9,
+          "title": "水清岸绿入画来 西宁幸福河湖建设让生态福祉触手可及",
+          "source": "ThePaper.cn",
+          "pub_date": "2026年11月29日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91TE9ELWt3VGlTcDFVdkNLNnl3UTVHNWJ6Uk9xWGtCdW5iVmpNVEh3SW05a3ZrQkNoNzZub01oWXJjS3Y2WDRKc1F2QnI1WHJEY0xRYVZWeHdLMlhJeFJURw?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年11月29日",
     "news_date": "2026年11月28日",
     "update_time": "2026-11-29 00:00",
