@@ -1,5 +1,170 @@
 [
   {
+    "date": "2026年12月02日",
+    "news_date": "2026年12月01日",
+    "update_time": "2026-12-02 00:00",
+    "total_news": 16,
+    "category_count": 6,
+    "news": {
+      "防汛抗旱": [
+        {
+          "id": 1,
+          "title": "跨生态系统迁移的水文—社会—生态框架支撑包容性可持续水资源配置规划",
+          "source": "生物通",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sM2xKWDlESEszNFlRTGw5enN0SXZYN2N6bjVMeFhoNHcyMTNkbmxTZHpORmdXY1BEUF9jMnNOQ0hOdGJCRTBDekQ0R2tCb2U0N2RKUWVmdVl1eFIzZnZSZUI3YWQxWndEVjJVQU9B?oc=5"
+        },
+        {
+          "id": 2,
+          "title": "湖南华汛应急排水抢险设备：防汛排涝泵车厂家，适用城市内涝救援场景",
+          "source": "凤凰网",
+          "pub_date": "2026年11月30日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzR2Z0UlhxY29IZ1RCUk1hdEdxSUdfU0I4eENoZXZmbUZhdXlHQ2dMekk3X2RXR0YzYzhYcGtheDFHU3RMckFkdWkyaHBsaWM?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 3,
+          "title": "世界最高！新疆大石峡水利枢纽获吉尼斯世界纪录认证",
+          "source": "https://www.tlfw.net/",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHYnZ3eFBuUVhzQ2RjaC0zZlJDSklTR1dwaGpTZ0dnMHN3ZElCdFc5Y0VTRXhtbk5mWW14TVkzV0V6YndfdURRRVRDUGR0d2lQMDZ6Sm5DVlI0RUFyZndOT08yMHY?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "银华绍兴原水水利REIT (180701): 银华绍兴原水水利封闭式基础设施证券投资基金关于项目公司原水应急保障Ⅲ级响应",
+          "source": "中财网",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WbER1b1NRT1dldExZaFk1eWUzb0NnSkpMRXllUS11WWhMRjZBcWVnZm80TVgwTXFqTWJOdC0xMEhianFyTi1tNWlubUVrNkpNNWt6OEln?oc=5"
+        },
+        {
+          "id": 5,
+          "title": "钱江水利中诚信ESG评级维持AA-，位居A股同行业50家公司排名第1，与兴蓉环境等同级、高于重庆水务等",
+          "source": "新浪财经",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0EzdHprUS1hYkowTWMwbTBPMjEtd04yQnFuVHNyVHAtaWFVQUlxSHFkbU9UWU1VdGM4ZE1UUkN1cVM4SHd1SEx1bDBGQ2tSWTRIaW1SR0UxZXREWXA4TlNVUi1sUDNTQ1hRU0tXeXJhaVhEZWxJTF9OVFNvNWU3R0ZhZVV6bjFrNGZ4X1RR?oc=5"
+        },
+        {
+          "id": 6,
+          "title": "水利水电出版传媒高质量发展座谈会在京召开_快讯",
+          "source": "中国出版传媒商报",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0S1Jlbzg5eEh1Tk1IcWNRQkM1akJPRlZ6WmdIQ0k5eG5kMXBCU3VMZWtPYlRDZHJUNHNmbnNQQks0a1A1bkdMeV9HY2RGVmxJT203cjBkWnhBZGwz?oc=5"
+        },
+        {
+          "id": 7,
+          "title": "茂南区公馆镇下垌村开展水利清淤疏浚",
+          "source": "茂名网",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Geno3ZWZaSjZYRjRGSnkyb2VLMGxjSmRfQmhpbHFkajNTNjJLeGVsNDhsbFRMdVhMQzBsRVdrQkZ0b0JTcTVtM29pd3hDMlpOcVRiaHY3cDNDcXM?oc=5"
+        }
+      ],
+      "水利工程": [
+        {
+          "id": 8,
+          "title": "严家咀渡槽完工 亭子口灌区一期工程建设进度近84%",
+          "source": "四川新闻",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaM2ptMGpTcmJXR1F3d0JJLV9JNmY0UHNaRlVDWkNmeXhxOGxFdVhYVEs2aW5aVjN2NldYVV9VbFp2VF9acFdfQU9pOXJfakxZQnNWMTlWenlKMVVpMThsQmpKYw?oc=5"
+        },
+        {
+          "id": 9,
+          "title": "温州国家海洋经济发展示范区海塘安澜工程全生命周期数字孪生智慧管理解决方案",
+          "source": "信息化观察网",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CX09iTUtERUFyY1VUV25IVlo2TlkwR2ZPc3kxY21Pa2loY0J0d05BbmFQekdVX2x4VGxrcDZPdGZFY242dFhxbUh2WmhkZTlpTndhUHdlQnJVTkU?oc=5"
+        }
+      ],
+      "政策法规": [
+        {
+          "id": 10,
+          "title": "水利部：涉河建设活动和采砂管理要更规范",
+          "source": "新浪财经_金融信息服务商",
+          "pub_date": "2026年11月30日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdzJST3FfY01ZdVhsRjlzNTZ2aEFMa3ZYYXJVU3VCNVNZVG9VTnlPU1RlSnhXa1JSSV83NjdETlc5SGExbVJkbXpHUlBORFV6Zzl5SEVEWnkzTlUzckNWQXZwTDRWaldQSEF4WE5mUGp2MEVkRDd4MXhTNW5KbDJBNS12Y2llcGJyWVpHblZxdHJobnBxYklieQ?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 11,
+          "title": "为河湖保护治理提供坚实制度保障——国新办发布会介绍全面推行河长制十周年有关情况- 即时新闻",
+          "source": "东南网",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZVVY0dmVqQ3RQOXpCWWt3ZU5RYXJKOXpvekpmUmx0MlhjQlJtN3dIY2pYcVBDSkRfc2laLXpjWjFvdWpCUzlpeEpuUWYzd0tucHo2ZnAxNy10VFFUNWJtdEdfMA?oc=5"
+        },
+        {
+          "id": 12,
+          "title": "广州市举办2026年全面推行河湖长制培训班",
+          "source": "广州市人民政府",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDSF8tUDhzc1J6UnI3NnBab2lWcEVpd2lNMVJSbXJWeVlxQllMRVFsNW5lM01ZazRnZkZLS1VZSDFWdU1iSzFfTy0yd3FlSzBHSjUtMEVRZmpDWHhmZFc1Y3JFYmdoUEE?oc=5"
+        },
+        {
+          "id": 13,
+          "title": "连续六年100%达标！新余人的饮用水水源地水质，太稳了",
+          "source": "凤凰网江西",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DZE5hWDJvd2pJT2xOMVZ0ZklsWDliR2RWZmlNR3pKTUVGOVkyWGJfVzQ1UERhZzl3SmFPQU45ck9OSnNGTldkc1l3?oc=5"
+        },
+        {
+          "id": 14,
+          "title": "国新办发布会多次提到北京河湖，涉及三个关键词",
+          "source": "新华网客户端",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0xlNGFQMG9xNkZmWkhWeHJ6NlRpczJHZktwLS0tYVdpdWhLci1GMlJ0cFlxdUQ1MTlwWE5SdjZYdkhydENUamZyQUQtUlRmRDl6UThDbHpDQ2FUaUduT0poUFZobktlM0t1bG5STGRzUVdkTzBOenhDODVEMDgzY1pRZk5RT3I1ZVdraVZQUU9VUzNOSEZONWdn?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 15,
+          "title": "全链条多维度筑牢珠江流域饮水安全屏障",
+          "source": "中国水利",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VZF9EUHpPRmdUUGtRaWdWTVcwOUhSeG5Pb2VFd0VESzUxckhsRUJ3U1hHX3lGQWNweVotUG9NY0FJZzVrY21ES09GQURyQjNTakxuUGtzYm5jZlhIUENHVG5ncC1fVTN0cEhLV1BXZlkzRXA4M1FjalNB?oc=5"
+        },
+        {
+          "id": 16,
+          "title": "南水北调沿线最年轻的“小哨兵”，武汉这群孩子国新办新闻发布会上获点赞",
+          "source": "武汉市人民政府",
+          "pub_date": "2026年12月01日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Ym9KYzU1eTZEelFCeklBMEx6ZThsNVNYSFkxdUZpTmpYYnlRTDlhbXhTdHVpNXlPTnRDZTk1TnkxaDkyQjlRYXl2OEpEUEZxZ1B1T29LYnU3N2N3Nmt1Q1Y4bllFUEI4U3FuVFgyZ28?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月01日",
     "news_date": "2026年11月30日",
     "update_time": "2026-12-01 00:00",
