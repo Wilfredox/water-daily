@@ -1,5 +1,179 @@
 [
   {
+    "date": "2026年12月05日",
+    "news_date": "2026年12月04日",
+    "update_time": "2026-12-05 00:00",
+    "total_news": 17,
+    "category_count": 6,
+    "news": {
+      "防汛抗旱": [
+        {
+          "id": 1,
+          "title": "大鹏新区抢抓“黄金期”冬修水利，全力筑牢水旱灾害防御与供水安全防线",
+          "source": "深圳政府在线",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BV1VyVlZPSWhGeXZibWtqQk9GenBiSUFwT1lUMldiVXVuTEVnNHkyNmFseTBFc3Fqd1NfYkJsZUhkY0dYbVBEcFI0bld1Y3FlcnpNMVpXQ1B6OUxKbFlmY200U0lIeW13dU8wTFM2c2lyb1VnRElr?oc=5"
+        },
+        {
+          "id": 2,
+          "title": "农发行四川省分行：擦亮“水利银行”金字招牌，写好东坡故里“水文章”",
+          "source": "Sohu",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSlk1VlpCLU5vOEdYRUNNQzNRQy12Zkx0Yi1hSzB1U2sxUzI1dFBjLUNkSjZicEJFN2I5STA4dVRlVHZsaUV0RjFoMF9kN2RaREE?oc=5"
+        }
+      ],
+      "水利工程": [
+        {
+          "id": 3,
+          "title": "江西福寿沟、潦河灌区入选水利部首批重要水利遗产",
+          "source": "凤凰网江西",
+          "pub_date": "2026年12月03日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nWUU5dklUa1NmelpLallrZlFfR2kzNHNCWWpRbUk3WWE0WXAwWkJkMGxFU05YUVVueU1jRmh5YkdaM1BHaXY5bS13?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "甘肃加快织密现代水网：引洮延伸工程开工白龙江引水加紧论证_本网原创",
+          "source": "中国甘肃网",
+          "pub_date": "2026年12月03日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BMVh5ekwxRGgxbGJYRmtHTUpXTnE1bVJJYmdBZFd1Sm5hTjVILWI4NjVxOWJWSjhKYVRnbWR0MXBJTWJUWkZ2eTdiTUFxVGZZRWdrd1Q4WTFqMUpQVjhPZlRxUVdFVEtUY004?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 5,
+          "title": "中国超级水利工程惊呆老外，纷纷直呼：世界基建看中国",
+          "source": "网易新闻客户端",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpUzVnMzBPRk5jQVpnSkNaVDJQUjFPdnQtbzFKb1FYYmx6YjVsYnhMdEd6S1ZsaUZNNUVkdWdRck9NdU5GcXlfb3U3ZFYtX0F5QnZj?oc=5"
+        },
+        {
+          "id": 6,
+          "title": "农发行四川省分行：擦亮“水利银行”品牌，金融“活水”润营山",
+          "source": "Sohu",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeXRieUNIclVxVkx1eV9lXy0ya1U3U1oxbmlLWWxXTXVPZWJUNjRSNWM1dzQ0bjg3Rzh0aDVwQW03aVBpMDFUWHg0SDh6VUhzT0tqeHNpQmRiYVhFbGZPT25oY19UOTA0SHF1RVg3NHpHcDQ2Tm1jVC1mNFo3WER6LThDTVdZTWYx?oc=5"
+        },
+        {
+          "id": 7,
+          "title": "吴小龙任水利部长江水利委员会党组书记",
+          "source": "ThePaper.cn",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OLTFRaVkzVGhnMU9ZZ25wMHZZcEpsSExYb193M2o5VU9BOWgxZE91RjNUY1lOWkZWVmJPS2s5c2I2RjlOUFFuMFo0c2MxcGMyZDUtZnR5Y3VyRDJpTWlMdQ?oc=5"
+        },
+        {
+          "id": 8,
+          "title": "水利部点赞的武汉少年背后，藏着一座城市的十年治水答卷",
+          "source": "荆楚网",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmU05mZDhtUTAzdTVCRlRGQW5tcFVqOE5nSkxrQThHcVk0VUtMTFo2N0ZOcUpmU0tsTldKaEU1S25PYUQwNklzanBpSDA2SG4tZkVqWjB2THlYTmdVZ3pFdjlVYmUwVEFSOTc0bEl1T3ZYZw?oc=5"
+        },
+        {
+          "id": 9,
+          "title": "开局起步“十五五”——奋力谱写中国式现代化甘肃篇章主题系列新闻发布会（省水利厅专场）实录（文+图）",
+          "source": "甘肃省人民政府",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80bUloR3AteXQ3RXF0RXBUWS1XSF8wbXExWTlBTmlBXzdhNXgwVFpoXzJvTzA5MDVBX0VLNVhQcW9TZ3hadjNSanJuV3V4MG9TRGpyUUpNMXhjOXZlSGpYMGpXSEEtdmc?oc=5"
+        }
+      ],
+      "政策法规": [
+        {
+          "id": 10,
+          "title": "漳县：科技赋能织密“水网”绘就生态惠民新画卷_来稿选登",
+          "source": "中国甘肃网",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wRjRra1F6Wndad1BKVFJZR2lKaDdXLWo0Zm10U1UwbFZUS3JkczZuRG04bXdRZlpGcTVMZ25fN1RZdFk0ZXJkV2dtcG8xWjlXZHVfdzl4QWpKaURNbGVWS3Vqd3ljaC1hVGNj?oc=5"
+        },
+        {
+          "id": 11,
+          "title": "南昌出台水利执法船艇运维支出标准",
+          "source": "凤凰网江西",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1oclY5cFJqek9IUUFORkRqOWxNNTF4TVp5ZzVwc3Z5R1BFeFBrbi1ZaTgyVkxKZ1E1bWVGUTZ1UUcwNEdERDFWUzRn?oc=5"
+        },
+        {
+          "id": 12,
+          "title": "目前国家水网覆盖范围占国土面积比例达80.3% 水网建设刷新“进度条”",
+          "source": "Sohu",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSy1XTW8wbHVrWnozdFRDeTFkOWxEVUtMY0lCYWxBMWhITmQ5aEx5aW9lRlAxMWRyZ1ZOV1V1SnZFWlJtcnZkdFRCUGdaTFdiTjc0enA5akVoN1Y3Vm1CSGNtMHpiM3R2dWF3S3NVa0E0VFYyYnJ1aTFVOWwtYmFEU3RvOW8zakdfOXNLUA?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 13,
+          "title": "“十年治水润三湘”⑲丨科技筑屏障 碧水润湘阴——湘阴县以智慧河湖助推河湖长制走深走实",
+          "source": "新湖南",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10VUR0UGNvZHV2U2tmZWtEUC0yaS1aSVJoSVNBdEZ6ZE9ROFhiWFhFSTE3TzhYd3pTWlRsTlZnRjN1SFhCLTgwR0F2Nndia3RNN0xhY0V6TUU4bEVtZlZV?oc=5"
+        },
+        {
+          "id": 14,
+          "title": "万荣县开展2026年度河长制工作专题培训",
+          "source": "Sohu",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHRTX0c1OVpteXpuRlpELXFWZkpaa3daN2t3Q1lkVTZyODdDNS1fSmNSZEJQZElla1pjUllRd1ZvTUI2amxSLVN4ZjFyeHd2WkVlQTlsbVlXMHpKVlFyMlZBaFpDRzVZYVJ0NTFMeXozSzI1QVY3V2llTGxncktkM1FtdWNSWWJhdGRQVg?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 15,
+          "title": "海润集团开展“冬季供水服务进校园”志愿服务活动",
+          "source": "半岛网",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hNzBJMWtDN3I3VjlRZEtTeEhqOHJIN3NCNjJ6ZWZ5cnRaU0ZIRm9Gdk9KaXVmRmtaRXdWYjRJMjlNODZzYk5QaU9BWjRpVmdicUtVdW1hR3ZpXzVH?oc=5"
+        },
+        {
+          "id": 16,
+          "title": "三部门联合印发《节水载体达标建设实施办法（试行）》",
+          "source": "潮新闻客户端",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZUpQYlp5R29SRjBUUTI2UGNJa2M3dkxVM3ROSGcwaTV5ZVlfcTE4NVRXb1UtTnAyUThfQ1dOYkNBYWFCNlktZW16TV84ZWxDajJFdmRyUXczQ0dDWE1YYi1UMEViZmdWd0FPaHVBYUF2VDA?oc=5"
+        },
+        {
+          "id": 17,
+          "title": "湖南农业大学节水服务赋能三农 其方案曾亮相联合国官网",
+          "source": "红网",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmdWFIcFU1bVh1aGVjenBUdjhsNlRVaDl6djI3bGw3cFVnOGxqZE9SUHpYV3JsUDVUMTNVcmJraXlfZVV3OE9LX182MklGamhjZF9xeWpWVFNyTC1QcThrVWxyUQ?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月04日",
     "news_date": "2026年12月03日",
     "update_time": "2026-12-04 00:00",
