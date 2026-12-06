@@ -1,5 +1,152 @@
 [
   {
+    "date": "2026年12月06日",
+    "news_date": "2026年12月05日",
+    "update_time": "2026-12-06 00:00",
+    "total_news": 14,
+    "category_count": 6,
+    "news": {
+      "防汛抗旱": [
+        {
+          "id": 1,
+          "title": "大鹏新区抢抓“黄金期”冬修水利，全力筑牢水旱灾害防御与供水安全防线",
+          "source": "深圳政府在线",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BV1VyVlZPSWhGeXZibWtqQk9GenBiSUFwT1lUMldiVXVuTEVnNHkyNmFseTBFc3Fqd1NfYkJsZUhkY0dYbVBEcFI0bld1Y3FlcnpNMVpXQ1B6OUxKbFlmY200U0lIeW13dU8wTFM2c2lyb1VnRElr?oc=5"
+        },
+        {
+          "id": 2,
+          "title": "农发行四川省分行：擦亮“水利银行”金字招牌，写好东坡故里“水文章”",
+          "source": "Sohu",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSlk1VlpCLU5vOEdYRUNNQzNRQy12Zkx0Yi1hSzB1U2sxUzI1dFBjLUNkSjZicEJFN2I5STA4dVRlVHZsaUV0RjFoMF9kN2RaREE?oc=5"
+        }
+      ],
+      "水利工程": [
+        {
+          "id": 3,
+          "title": "碧水悠悠幸福长——港城水利的民生视角系列报道之十 小塔山水库：家乡的“大水缸”与安澜屏障",
+          "source": "紫牛新闻",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zU3M0bV92YWZucldtb3hzNEZHWUQxci1VVVZFM1JkWng1aFVVemZVZktwVWhCSzZWakhTR0l5VUNUZnpmWXVmSmdSOTc2c3lQTjltZnU5dzAxdUtFU0hDYXVMb1N0bnZzNTJKVktLcw?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "梧州：监督护航农村水利项目提质增效",
+          "source": "新浪新闻_手机新浪网",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0lDWDl3eDlYWndIREFhV0N0bTNVUGNhQl9YM2U5bXRXb1JDY3hCc0ttRXA0QkV1WGw4NnhLampfZFpOc2hMcmVRcGxpcVpCOWJLV3RaU2dMMlFBbXdCd0l2di11NEc2VEpEVk9ieDViMFdQZUdFX2d0ZGhtSWNMR0ZnNU9qS2ZIZDUyWVdPUVhnRHFGd0R5REdTRXIyaDNabUpyWlpkMDNBWEdOekgybg?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 5,
+          "title": "湖南水利系统办公室综合业务培训班在长沙举办",
+          "source": "红网",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KWHhYOFZ0RElIRTh3WXhJLUxOdXZmUVl4cTZuWXVYZUhFcEQ5SEZUVlFWMFZKdWtZNDkwYXhYTFhNMUtzb1RaLUFDaThJREFBM1FCeVZ2VFdBWTZJRWdRaXBqOA?oc=5"
+        },
+        {
+          "id": 6,
+          "title": "中国超级水利工程惊呆老外，纷纷直呼：世界基建看中国",
+          "source": "网易新闻客户端",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpUzVnMzBPRk5jQVpnSkNaVDJQUjFPdnQtbzFKb1FYYmx6YjVsYnhMdEd6S1ZsaUZNNUVkdWdRck9NdU5GcXlfb3U3ZFYtX0F5QnZj?oc=5"
+        }
+      ],
+      "政策法规": [
+        {
+          "id": 7,
+          "title": "漳县：科技赋能织密“水网”绘就生态惠民新画卷_来稿选登",
+          "source": "中国甘肃网",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wRjRra1F6Wndad1BKVFJZR2lKaDdXLWo0Zm10U1UwbFZUS3JkczZuRG04bXdRZlpGcTVMZ25fN1RZdFk0ZXJkV2dtcG8xWjlXZHVfdzl4QWpKaURNbGVWS3Vqd3ljaC1hVGNj?oc=5"
+        },
+        {
+          "id": 8,
+          "title": "南昌出台水利执法船艇运维支出标准",
+          "source": "凤凰网江西",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1oclY5cFJqek9IUUFORkRqOWxNNTF4TVp5ZzVwc3Z5R1BFeFBrbi1ZaTgyVkxKZ1E1bWVGUTZ1UUcwNEdERDFWUzRn?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 9,
+          "title": "持续打好碧水保卫战 筑牢襄阳水生态安全屏障",
+          "source": "长江网",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zVldZZExPOWRyMUtHRElIdXNkOEJSR2FmWW4wVHBoZ3U0V2pzX0VYbGluYzFvaFFscTVKV3VZOTF3RDl1N0VGMnhGbkVXMGFPVzc5VmFYal9pdUU4Qk43OFN1RllTSVNxdnc?oc=5"
+        },
+        {
+          "id": 10,
+          "title": "空中探、云端管、地面查：民勤给河湖配上了“立体天眼”",
+          "source": "中国新闻网",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TWDV2bDloTS1rWENzMXhLNWtDd1hBdmdpSXBqSnpTa2N4WHFtVE9VR1RzaUsyWjQxMVV1cWhtM2tUWUFFdFJmaEdDdXZfU2dwaHpvQ0h6QUpCcUhpWmpiWDQxVkZyemZH?oc=5"
+        },
+        {
+          "id": 11,
+          "title": "甘谷县水土保持站：贯彻全会精神 以水保治理筑牢生态安全屏障(图)",
+          "source": "天水在线",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xUHk3SUViTUlYMGZVN2M3SDZ3Q3JWV0VLTlpBcG4xREVhSFEtRmFNeWIyWmpvR0cta2R3b3F0cVNieXBzSDNNVXJBcjdaQXh0MmN2S0MyZ0p3Ukl1c1BFMFYzU3gxY0wxcWc?oc=5"
+        },
+        {
+          "id": 12,
+          "title": "武陵源区：备舟巡水护生态联动执法守河湖",
+          "source": "蓝山县人民政府",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYTm5HTFRrclJMMi1hc3NRZnYxWGtSdFItcG5SSUNzaVpXNC1kYzRLR2djd3d4Y1NWV29taThOZTRXbWhWdGRRUERYT1NoRlhrRWE0TVJvcFh4WkxK?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 13,
+          "title": "【典型案例】内蒙古自治区商都县一泓清泉润民心 筑牢饮水安全屏障——商都县高度关注农村饮水安全工作",
+          "source": "新浪网",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHLXVXaktKMEZZdVZjT2pNem5oM0tINUgzaWxUaXVDeHdtbGpQZ2RveVhCUDZMdC0tUkhSWXNFUjJhZzJwMmtidkp5eVdxVW1YTDFhdkNxQ0RrZXFVODN1T3czSUZlbElCTVB6aEtiVjFLdw?oc=5"
+        },
+        {
+          "id": 14,
+          "title": "三部门联合印发《节水载体达标建设实施办法（试行）》",
+          "source": "潮新闻客户端",
+          "pub_date": "2026年12月04日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZUpQYlp5R29SRjBUUTI2UGNJa2M3dkxVM3ROSGcwaTV5ZVlfcTE4NVRXb1UtTnAyUThfQ1dOYkNBYWFCNlktZW16TV84ZWxDajJFdmRyUXczQ0dDWE1YYi1UMEViZmdWd0FPaHVBYUF2VDA?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月05日",
     "news_date": "2026年12月04日",
     "update_time": "2026-12-05 00:00",
