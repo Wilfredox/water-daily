@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026年12月07日",
+    "news_date": "2026年12月06日",
+    "update_time": "2026-12-07 00:00",
+    "total_news": 8,
+    "category_count": 4,
+    "news": {
+      "水利工程": [
+        {
+          "id": 1,
+          "title": "61.8亿元！郑州重大水利项目中标结果出炉",
+          "source": "Sohu",
+          "pub_date": "2026年12月06日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXhsdUFZU2U0ak5UUWs5Sl9oYldCNG04WkVQR2dMQ05QRXljTWIxdEVHSmRDbjQ1S1YzbHNOOHZ0Wnh5UkozczhWa1d2QkpmNHg1ck1IS1RBZ1FIXzZ0eW5FVFhMajVmNXd4WFZZU0hSZWtyUnZQUWNKYXZReXB6aFgybFIxS2ZIVkJ4eQ?oc=5"
+        },
+        {
+          "id": 2,
+          "title": "“六张网”背后的资金密码丨工程建设加力提效 重大水网工程资金如何保障？",
+          "source": "四川在线",
+          "pub_date": "2026年12月06日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GeThfOU45c3NGSmhPUmRYWG8wWkpMWHZhZEs0RWJRY2VaRHNNUzhvZ0VBanQ1Nk01SVh3clkwWHpwdVFSbThqOVZVd3ZOUUVsTm1Ib0phaG5DbTlIbVZJUDBR?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 3,
+          "title": "抢抓工期 多个重大水利工程迎来新节点",
+          "source": "千龙网",
+          "pub_date": "2026年12月06日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tbHJuRVNiZFM1NUpYdHpjM1FYVkU5blRVaVUzOVAyVnRRS042WGNFRmdEbHBLRWtuT2ROaHdGY0lYZ2Mwb3YxRlVZd0tIT01FVkRkTDhiLTF1MVZ0bldF?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "湖南水利系统办公室综合业务培训班在长沙举办",
+          "source": "红网",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KWHhYOFZ0RElIRTh3WXhJLUxOdXZmUVl4cTZuWXVYZUhFcEQ5SEZUVlFWMFZKdWtZNDkwYXhYTFhNMUtzb1RaLUFDaThJREFBM1FCeVZ2VFdBWTZJRWdRaXBqOA?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 5,
+          "title": "2026年龙华碧道骑行嘉年华顺利举行 近千骑友畅骑18公里幸福河湖",
+          "source": "粤港澳都市网",
+          "pub_date": "2026年12月06日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iOXBKak9MbzJMTHl6TjdsbXdEN1V4MDB6d3F5N3BkM3VIbkZITGtGNDdQTXNwVW1WTXdpUVY5cFlHQnZET0tRekhHRXlfcktuZnVqSXZrbmdEMzQ?oc=5"
+        },
+        {
+          "id": 6,
+          "title": "持续打好碧水保卫战 筑牢襄阳水生态安全屏障",
+          "source": "长江网",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zVldZZExPOWRyMUtHRElIdXNkOEJSR2FmWW4wVHBoZ3U0V2pzX0VYbGluYzFvaFFscTVKV3VZOTF3RDl1N0VGMnhGbkVXMGFPVzc5VmFYal9pdUU4Qk43OFN1RllTSVNxdnc?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 7,
+          "title": "嘉禾：从“保供水”到“管好水” “三化”管护疏通农田灌溉“毛细血管”",
+          "source": "新湖南",
+          "pub_date": "2026年12月06日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DellkdnB3dGRhODc4V2xKbUFUSEVxM3BCRDRoaURoS1c2OF9BbWNEZ2JBY0E2Y0V1SnRvRmhBNXE5WTRHYW1mUjJlRFZsdmhxUDY2cjZCdF9oM2ppU21V?oc=5"
+        },
+        {
+          "id": 8,
+          "title": "【典型案例】内蒙古自治区商都县一泓清泉润民心 筑牢饮水安全屏障——商都县高度关注农村饮水安全工作",
+          "source": "新浪网",
+          "pub_date": "2026年12月05日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHLXVXaktKMEZZdVZjT2pNem5oM0tINUgzaWxUaXVDeHdtbGpQZ2RveVhCUDZMdC0tUkhSWXNFUjJhZzJwMmtidkp5eVdxVW1YTDFhdkNxQ0RrZXFVODN1T3czSUZlbElCTVB6aEtiVjFLdw?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月06日",
     "news_date": "2026年12月05日",
     "update_time": "2026-12-06 00:00",
