@@ -1,33 +1,24 @@
 {
-  "date": "2026年12月12日",
-  "news_date": "2026年12月11日",
-  "update_time": "2026-12-12 00:00",
-  "total_news": 15,
+  "date": "2026年12月13日",
+  "news_date": "2026年12月12日",
+  "update_time": "2026-12-13 00:00",
+  "total_news": 12,
   "category_count": 6,
   "news": {
     "防汛抗旱": [
       {
         "id": 1,
-        "title": "第八届城市防洪排涝论坛在武汉召开",
-        "source": "jingjiribao.cn",
-        "pub_date": "2026年12月10日",
+        "title": "《关于加快构建洪水控制、洪水利用、洪水塑造体系的指导意见》正式印发，来看权威解读→",
+        "source": "湖南红网",
+        "pub_date": "2026年12月12日",
         "content": "",
         "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jN1FHd0pJRWMyaFdVYXJ0Q2hwTUdDYmZhbEJPV1B2Q3B3Vnk2cTFXT3hhWDBzRU9COXBzMllfdjJnWE5qMnkwQ2tESVI2dHZwWUEtMFR5Q2xscXd4bENyMTdTdw?oc=5"
-      },
-      {
-        "id": 2,
-        "title": "文川溪连城县治理工程加紧施工 筑牢乡村防洪安全屏障",
-        "source": "QQ News",
-        "pub_date": "2026年12月10日",
-        "content": "",
-        "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUVJpYmE2a09idTdyd3BhaUQ2djg3Tm15clo5Q1BzVlBHSjd4QzJVYldqS2tjaUd2YUNjNDJfTEpJRnNiN2ROZkxTRlcyMUVUOEduY25R?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLcS1xU194VGt4MDZ5R1hzVUY3YTlGM05OcG50Zml6Q0d6MHhNMXBSYnFxM0Z4UjhMOXRjOHBId3RoNDdkUUFfU00wNGZ1Z3lDdnp0cFktN2NmVWlKZWN0SXlWNA?oc=5"
       }
     ],
     "综合要闻": [
       {
-        "id": 3,
+        "id": 2,
         "title": "四部门：因地制宜扩大非常规水利用规模和场景",
         "source": "证券之星",
         "pub_date": "2026年12月11日",
@@ -36,56 +27,65 @@
         "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHWHVVc2NFUmN1UHhTMl9BSXkzWWwzX1R0S1owYVIxMjZLS2xlMTl1VWFjN0lzX09HZWIyWGF5QzZ6Smx3WFBEeUJFNHd6R2o4dTg2SDNUOHNIaVBwUmE3OA?oc=5"
       },
       {
-        "id": 4,
+        "id": 3,
         "title": "【ESG动态】钱江水利（600283.SH）获华证指数ESG最新评级BBB，行业排名第8",
         "source": "证券之星",
         "pub_date": "2026年12月11日",
         "content": "",
         "impact": "对水利行业发展具有积极推动作用。",
         "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9STC1ycW1GaFBKQjhTSU1DQ1JveHlQYnlXMFI4UmdRN0FFUS1nX01BWTgyeklGVGRYcngydDhuVDlMSmhuX2o0c1ZlRUo5R0J1ZXhORUM0dWlibHdDYWlxSQ?oc=5"
+      }
+    ],
+    "水资源管理": [
+      {
+        "id": 4,
+        "title": "万元GDP用水量下降19%，用水效率全国领先！青岛将推进全域节水提质",
+        "source": "青岛新闻网",
+        "pub_date": "2026年12月12日",
+        "content": "",
+        "impact": "有利于推进节水型社会建设，保障供水安全。",
+        "full_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52NS1HZS14WXJ4T2gySmtNNEh1V2RGZkNXa25hNnNOUmxDQ3g0c1V6a1otQWxtYTRlM1pobWl0Y2U5QzBBUTlFMzZIOXl1UmhIWXBhNGVmSjNBNHdzc1ljU2RONEtWV1pCNlZzNUp6YjRJZE9jajZ3?oc=5"
       },
       {
         "id": 5,
-        "title": "驻省水利厅纪检监察组: 攥指成拳聚合力联动监督破梗阻",
-        "source": "河北省纪委监委网站",
-        "pub_date": "2026年12月11日",
+        "title": "住建说法·供水条例⑨ ▎饮水思源：您家的“水缸”被保护好了吗？",
+        "source": "ThePaper.cn",
+        "pub_date": "2026年12月12日",
         "content": "",
-        "impact": "对水利行业发展具有积极推动作用。",
-        "full_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFNlVMenFVeHRLLXJiemhnQi1yR0UyUnhQUU1ubDNlYjYwdW4xdXJrWlhsTEFrR09Qdm1fMktsWEJITndkaTZneHBzaVpEc2FBNHo2bkxheUtYelhBcnU0ajJ1Xy1SSGc?oc=5"
+        "impact": "有利于推进节水型社会建设，保障供水安全。",
+        "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9na1plQnZ4RHNuZU4tZE1HaWlBOTFIWDFEdEcyeExBQnMyZUVRZXh1Wmo4MjJJTnFld1F1UjhDOUt2SnpyS29zUFdNYTV4QXdCbTRYa3hxcl9LOVZpOGZoSg?oc=5"
       }
     ],
     "水利工程": [
       {
         "id": 6,
-        "title": "陕西水网建设进度条刷新：今年开工水利建设项目2800个，投资超466亿元",
-        "source": "新浪财经_金融信息服务商",
-        "pub_date": "2026年12月11日",
+        "title": "福建：聚焦现代水网 加快“四大”工程建设",
+        "source": "人民网-福建频道",
+        "pub_date": "2026年12月12日",
         "content": "",
         "impact": "将有效提升区域水资源调配与防洪排涝能力。",
-        "full_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb3FGSGhKNWdiNHBBRlJjaldZWi1heFpBYzZ4TU5WWUJxc1V1QU80M0YySG0wVmlERHFqSm1qbWNvUnBoSDRoZllheEtqVXhEbVNKLUY2aHlBU2M5UDlrRDYtT2lTYnRFRHl3WFl3bjk3VUtNWVpNYTE3OEdCS1ZxZUhYaWdicjNjRG1GdGZzMGJYa1V1SWlZMldBMkRWcTVtQnBRUTJDMkk4S3BITEtkNW9JaDItV2NrR1Bmc2haOS1GMkNoTFRzSWx4WVJNQ08wME5tRXNOZEI?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZcmU4cmx2SFJnVDlGZ3MycFlOTVNtdUVCQVlNdlBVU2JrZU05ZUd1bll2V1YyRkFIbFRNQ3Q4Szg5RU4xN3gxbHBDd05rblE4MFc4TDBWOWVVSjYwUU42QzBwVTlGcVZWR3c?oc=5"
       },
       {
         "id": 7,
-        "title": "红枫湖连通花溪水库，有了最新进展→",
-        "source": "新浪财经_金融信息服务商",
-        "pub_date": "2026年12月10日",
+        "title": "铜梁区水利局开展大中型水库移民后期扶持政策培训",
+        "source": "华龙网",
+        "pub_date": "2026年12月12日",
         "content": "",
         "impact": "将有效提升区域水资源调配与防洪排涝能力。",
-        "full_link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxORmpHM3YxYk5LRHB3c2VTaTYwUjlMeUxJZmprSndVdFJOSTJhVnJ6MGZkRl9YZzN4LUR0VVhWcUxBQ2xZMUxVVlVwN0hpOFQwVUs4QzJwZ0NXZlh2TUpXUjlUS0tMQ2dWTk5xTWhNRTM1ejhVRkZhYlVONXpaUWxBUEk0ckwwcGUwbXZaN21RMXNwQ21Jb2hDRkRxUm9pb2pMN3VFUWZpckJrVGppbFowLVJQRDZScVBwcXNPYnlaZzhxV3FWdF9DbkFaUnJ5R0FXWjBFUFdyTkI1U2doZWhCMFppMXpRTFViaEV1ZF8wZF9wRDFIa2txMkdJZ1d3d3ZfSTAyTUFCdWhCUU1qOXBxcHdqYTlGckNJSlJzYXpFRzVGYjdady1HMG9BWmpIOUhlaFM0Q24tZ3pyaUxfNktSb1E3U2dtX0xfXzZzZA?oc=5"
-      }
-    ],
-    "政策法规": [
-      {
-        "id": 8,
-        "title": "湖南系统推进“十五五”水网建设实施",
-        "source": "湖南红网",
-        "pub_date": "2026年12月11日",
-        "content": "",
-        "impact": "将进一步规范水利管理秩序，推动依法治水。",
-        "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VeDU1dFFtQTZxejZyNzBPbW9pby1sc0txSXNhTHlVU3F4Nmk3WDc4amJkVTk0QmNacEo5MUJfY0F1alJmTWlIMk1EU2pTcGNhVHlKSGUxU0FZSVJGZE45V1JDWQ?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95V2Z0ci1MZXpSQ0d0blVHeHZGX1c2eTN6SUhQakxkWndPeDR0ajU2ZTdGVXdmSlZtVXlsUDRRcjNSR0hMVzJKRktfbjQtU1lCU0NZUU1pa1d5Yi1xUk8tRmxsTlk4ekQ2U3NF?oc=5"
       }
     ],
     "水生态环境": [
+      {
+        "id": 8,
+        "title": "福建省第十三个“水土保持宣传日”主题活动在福建农林大学举行_福建新闻_福建频道_新闻中心",
+        "source": "海峡都市报",
+        "pub_date": "2026年12月12日",
+        "content": "",
+        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+        "full_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pT1pGd0V2bzY0OUhXSjlFTDBVZm1CcnJpUWpXQnZNQzQ3MmZpYmZFNXBrNmJzekFwRXVKZTZuQTV2T0x0V2dsSFFpOWR0a3RLem9Fa3piek5fYnBwYlJHdVZCemhyQW8?oc=5"
+      },
       {
         "id": 9,
         "title": "四川扎进管护“末梢” 和老百姓房前屋后的乡村河湖库“较劲”",
@@ -94,62 +94,35 @@
         "content": "",
         "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
         "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWSklqVE5keldaY21DNXFYVENuU283dFpxRzRSYXhCMDFTTjVtd3MxMVNNdUxGYk50RDJOS0VsN01zWEZ5WEpXUkZUNmtxb3EwU3N4S1prM2NrNjRGd3lIUGVnOA?oc=5"
-      },
+      }
+    ],
+    "政策法规": [
       {
         "id": 10,
-        "title": "《经济日报》关注丨擦亮生态金名片护好首都水源地——河北省赤城县以幸福河湖建设探索生态优先绿色发展新路径",
-        "source": "河北广播电视台",
-        "pub_date": "2026年12月11日",
+        "title": "水利部和国家发展改革委发布《支持鼓励民间资本参与水利基础设施投资工作指引（试行）",
+        "source": "湖南红网",
+        "pub_date": "2026年12月12日",
         "content": "",
-        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kYVd3U2FmcldHaU5FUkdxV2FPR1A0ZGRnQnB1SU1EQzFueEtucnpuUnVWS1p4ejhXSVo0c3RHMFptZ0JmU2xNdGV6YmtKLTFRZnJ6T3lKZ0lMamFUWTRr?oc=5"
+        "impact": "将进一步规范水利管理秩序，推动依法治水。",
+        "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLTWtXbGhWMzZOTDBUNmtfYjA2SjlROUhtV2xwTjRfeUxIaDhJRjdnSGtyMjBhSGZYNG5vX1dYNVlVS2VoRjVvNEdpd3hYUmVidTVUWkZad05BN1I4cTFyQVdkbw?oc=5"
       },
       {
         "id": 11,
-        "title": "堤固河安岸常绿，白甫河绘就幸福河湖画卷",
-        "source": "中国青年网",
-        "pub_date": "2026年12月11日",
+        "title": "水利部印发《水利工程转包违法分包等违法行为认定查处管理办法》",
+        "source": "新浪新闻",
+        "pub_date": "2026年12月12日",
         "content": "",
-        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YQ3Y4dERaOWtyczh5TDBhZjZ1bTdGZ29tZVdGTGJ0TlJ5dTljTUp2a3JnM0EwVk9KWkFqSnNyNnREa1h4amFPVDRZLXJGY3hOUTM2c0tsa0xYNmFvSnZhYUpWS0o?oc=5"
+        "impact": "将进一步规范水利管理秩序，推动依法治水。",
+        "full_link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQOGFVN0xnUk52ME8tMmZvRDhNTk9mTGx3bWdTaGFQSHl6aU1MMGRqa180em9Bbm44NmZxdmRNdU5ld1I5a3pjUFN5US1aUktPNzhlNTBpd1NOQkZFUFByRS1jNndiOEY0dEwybEZDc1VkTUJJR3kzQUp3YjE2cDU5NWRLaDRCQUVYQVR4Z2stX0p2VnZwcGlsZll6MG5yMXFFOUFPOGlrc01nUms0dDJWcENDclpnbzZFQkUxUWpOZ3dRMGpNMWVCOVNNOElkV1RRSTBuSEU0M2xobzNqUXQtb1ZQSFQ0ZmRaUkRiQ1U4U24zUXVVMURXeUtEQkRwcjVGbmM2dENuZEpUOWJFVU1yd0wtbDZTUXlMUlFuQWxfYzFMYldiTUNHb0luV0d6MUZyNHRYWjJxTUZoeXRsN2xncGxGaGVUTm1lQkhmU19pdmpSMm1qQXU3ZGRvaGFuVVRwNUlB?oc=5"
       },
       {
         "id": 12,
-        "title": "生态环境部和国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》（GB 3838.1—2026）",
-        "source": "中国水网",
-        "pub_date": "2026年12月11日",
+        "title": "最新规划公示！涉及大项目、水利工程……",
+        "source": "凤凰网",
+        "pub_date": "2026年12月12日",
         "content": "",
-        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00SlFGVm8wU0VFMm9mSzdvb1VtaFRfckstS0kxYkk0Y3VfNjNSOFNncTFQelBzc0tEbTZuSWs3NXRqTHJOTWt3aWZNX0lBMlNqTXczRg?oc=5"
-      },
-      {
-        "id": 13,
-        "title": "事关全家饮水健康！我国首个饮用水水源地水质国标来了",
-        "source": "Sohu",
-        "pub_date": "2026年12月11日",
-        "content": "",
-        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzJ2eGxQSmNIdlFVX1R5YmlfYVZiMGNUQ3JXanR3SndNR3pxY29EYU9zeWZOVTBiTmp4d3ZkZFdhNGxveHNJeVNJSUlJLXF2NjJYWVNfTE9nRkpVblpqRGVpNVBFTmQ4aTlSNkl5ZDdCZ2tWc3VXTlpiZjBHY1BaczM5ZFJ6T092MlJVcQ?oc=5"
-      }
-    ],
-    "水资源管理": [
-      {
-        "id": 14,
-        "title": "媒体聚焦 | 数字赋能，智慧水厂保障农村供水",
-        "source": "武汉市水务局",
-        "pub_date": "2026年12月11日",
-        "content": "",
-        "impact": "有利于推进节水型社会建设，保障供水安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pcHYtREx3YlBSS0todk1PSjljQ2dwejlMVzMtdFdDSmI5ZF9IX1RuU3BvMjl3ZWxxcllFWmxLS292N3gtSVRCY3dXbGdvX1lIaGVFbllWRUhzOEh5cGJoZ05oMzQ1XzlBRUJmMFRWX1hXUQ?oc=5"
-      },
-      {
-        "id": 15,
-        "title": "严查工地违规取水 长沙供水专项整治守护消防“救命水”",
-        "source": "新湖南",
-        "pub_date": "2026年12月11日",
-        "content": "",
-        "impact": "有利于推进节水型社会建设，保障供水安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wLXVHcjZXTWo5ODJmQmpfLXZCVW1wZHU3SE8yT2VLR3gyNmppck1BWmo2cURyR1h2NGo2cmFSOVNxa2Z0WFBMek9tQ2tyWGx5MlBYbDV4SVllcFdoeG1F?oc=5"
+        "impact": "将进一步规范水利管理秩序，推动依法治水。",
+        "full_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1laDZpOURhc0JhYlRDM1VOZkwyYUFrbFNaRWVCNGlkXzIyQUlaOFZ2UkxUQ0JtclZlSDBDVDFCaWNfQVF4aTExWmhWOXk?oc=5"
       }
     ]
   }
