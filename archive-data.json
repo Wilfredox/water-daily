@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026年12月15日",
+    "news_date": "2026年12月14日",
+    "update_time": "2026-12-15 00:00",
+    "total_news": 12,
+    "category_count": 5,
+    "news": {
+      "防汛抗旱": [
+        {
+          "id": 1,
+          "title": "超强厄尔尼诺之后，水利水文与水务监测的三个落点",
+          "source": "同花顺财经",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FRWhFajRIVzZqTmlHZndOTmNaZ0RHSlRLdDRtWmdYam5vWWhQT21JZDMyazE4VEUyTmhCV2dxZ2RwWVN6QXZfVDNqSVp5SlFReEpWOXVUVDhkaEJTSjNmZDl3?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 2,
+          "title": "甘谷县水务局：深学全会精神铸魂 兴水惠民护佑安澜(图)",
+          "source": "天水在线",
+          "pub_date": "2026年12月13日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PVWlSaENGZjY4TW5nX1htMHc3Y1JiTkRqcjVXN25kX09sTE1VLWoteWRaLUtMcUhVQVN5QTRZRFpwZjExbVQwRkc2aExHMzhVRW9YUGE1bkdxXzhFX2RLT0syT3FvbXExY0E?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 3,
+          "title": "让更多群众喝上“放心水、优质水”——达州以精准监督护航城乡供水一体化建设丨市州观察",
+          "source": "新浪财经",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdy1jck5qYWk0ZU5lRnpyVlZUdDYyUWthMl80X1JZdjF5WWY1QjU1bjVGcTJyelVXdlNKaXVYRUMyVGNhaVVQenhQUF9VS0UyR0JWMHBObjFmV3J4S3FIWmZMQldHdHUwLWxpODRHVnVJVXZsNVBHYXRaRnBZTTRDQUhCdWJ1ajA?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "再生水日产规模208.1万方！青岛“非常规水”已常规化，占比稳步提升",
+          "source": "青岛新闻网",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UZ1RyVVAtdHZMRDI2RlVNdFVScm1EbkhWRnFmMWxfM0kwUkdpQTZfV1FILXA3V25zN2I4WFJndTMxckF6T2pxczlSYUx4VmZmRDNPSWlmNTBFQzJ3aFJKNm40bU9rdDZQQUFHM05fb2VhbG1UbTVJ?oc=5"
+        }
+      ],
+      "水利工程": [
+        {
+          "id": 5,
+          "title": "拉哇水电站顺利通过下闸蓄水验收",
+          "source": "国际电力网",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zNGI2Sm9FdVMwbmhaNDEycXdmcHNILW5fUUpaZTJBdW11MWlNQ1pROTQ2R2JxX2RHSWpfMXdWcFREVVpnbmNvUTBpN0liejVsSW1BOG1ua0NDcUlH?oc=5"
+        },
+        {
+          "id": 6,
+          "title": "广州北部水安全生态屏障建设提速！从化南大水库、沙迳水库地块控规审议通过",
+          "source": "Sohu",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlhLblA2Qnp0NGpPV3dFZXRBcmNGRi1IZk56djY3VDJTRHBMaWIzX25YelV3QktzaVZrLUZPd2puRko5UURQSWVXYnZaQ2lwcy15M1lqY0gwS2xNN0ZGVV9pQmE5QVdHMlNHTXV0VFFkTmtEV1JZMEZ6ZUdXd1BkUExzZ2U1Zy1i?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 7,
+          "title": "新疆全面推行河长制十周年成效显著",
+          "source": "中国科技网",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yV0xONG5RY3VzLW8tWm5SWGhUT3F1QnZ5R2hiMHFuQll6MnFRYVRzdkxuaVNHWlFBcTdEV3hxSndOaDVaNVJwcEVpMFV0NUQ0bHNzNmVhUmxKVzg5WUs2MVRyZXo2N0lySGxiY3lqOFI?oc=5"
+        },
+        {
+          "id": 8,
+          "title": "俯瞰神州｜中国河湖生态持续改善 优良水质升至91.4%",
+          "source": "TVB",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUc5M3lGQ0ZGaWJlQVhOVEFXY2xNWjdoeEhhZmY1bkpJSHhqX3ZLZ016clBBdTVnNVUxdUlXVTFSZHQtQlRUR0tMcU5OV2dWbjUwTEZ1QlVKSHJQcnMzMnJjajdfWkptWk9sTUViV0oyOHZMaDdhQWNtcHRzS2I2MkJ5LVVySlRoNmZsVjRLbGFFaVVKYjVlZGQ5R0MxTWVmV1FjaVZ3TTRLeXIyeHY4X01oYXdIdS15MzlNYXlETGNkSmk1cXFSTEVNUjVhbXJzYWstTlZTTlZrX2dEWXVGNVQ4Sl90Q0d1MTh5NWJGZTNFSjA5cTZnSng2cWZPZHVBYWFLVGVVWGhTMDdxUk9IbjhaNmtiTTJiSkptTFFqdnFMQm9tTXgxLVk0c3N0VjAtXzFyZDZxRWppNFk?oc=5"
+        },
+        {
+          "id": 9,
+          "title": "甘肃省首个一体化推进水土保持项目获批实施",
+          "source": "新华网甘肃",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVQ1ZWhaWUJsUk1UU2ZBMjRBN0RaTU84ZHFDWV9CM1lJMDcxdzZleFV3cXdBVldiWk1hZWE0eVctaHV5SnJnMlFfWlUtT1VyMDNWeWI3YmxFNXU3STdUcGpaM1ZzbHVKRkwwTEY3ZzV3SWtSYWM0bHFrcEswUTdrQTFR?oc=5"
+        },
+        {
+          "id": 10,
+          "title": "生态环境部水生态环境司有关负责人就《饮用水水源地水环境质量标准》答记者问",
+          "source": "中国水网",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLc255eEVEdDFyc19lYmpvcUIyX3FoQ0tpcmZudTFhOEdhblJJb3BnRjVOVHRBSXhVTUVrX1dreXRmQTI2eW1QQmhiMXU4VGZFQ1dhbw?oc=5"
+        },
+        {
+          "id": 11,
+          "title": "张家川县刘堡镇峡里生态清洁小流域治理见闻(图)",
+          "source": "天水在线",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55ZTZfTG1JTk11VVZPcnMxdHVCRVc3bmpEZHk0cVk5dHFsYzUzMjljVm9IaHVvMm1hV1N2Z2pvNXp2MklDSFJxMjR1UENLdGtMNUlST2dJdTUyYUU0eFB1Yml6Nl9aZldkWkhV?oc=5"
+        },
+        {
+          "id": 12,
+          "title": "武陵源区：备舟巡水护生态 联动执法守河湖",
+          "source": "湖南普法网",
+          "pub_date": "2026年12月14日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zM2N0Y09xTVc3eHhKdTJVLTFUdGZMcldxMTFBVUFDV3g0TU13NDg1OEhDUjB0MHVSQnNNalJtMjRvY2RSeU9nNEV5U3dLQUIwZnNCdnB4ZkFZVjN1MUh1SElMOA?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月14日",
     "news_date": "2026年12月13日",
     "update_time": "2026-12-14 00:00",
