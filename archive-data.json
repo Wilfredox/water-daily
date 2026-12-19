@@ -1,5 +1,152 @@
 [
   {
+    "date": "2026年12月19日",
+    "news_date": "2026年12月18日",
+    "update_time": "2026-12-19 00:00",
+    "total_news": 14,
+    "category_count": 6,
+    "news": {
+      "防汛抗旱": [
+        {
+          "id": 1,
+          "title": "未雨绸缪早行动，广宁县水利局全面打响2026年水旱灾害防御“准备战”",
+          "source": "static.nfnews.com",
+          "pub_date": "2026年12月17日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjZHQ0FCZDcySV9feFEtVkZpRUVyYThiZElpYm9Kd0JMZXF5RzdhTXpYNkZwdDh4TkZWT18ya280LUhJX3QzN3FTVjRmTmItRUNOSzR3MUpVM19ZOTR0Z0xVRWZienZib3VMWW96VGNyT0xRa0NHVjFBU25VZXJHU3Q0Y1o?oc=5"
+        },
+        {
+          "id": 2,
+          "title": "东西南北中，五条苕溪扛起杭嘉湖防汛大梁",
+          "source": "杭州网",
+          "pub_date": "2026年12月17日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjcXFKUFVCOGFPUDdueUFTMExIMGxndXA2WU55aWgwM0xtOVFOM0g2RzVpUUxmUVJLY3Jlc0FUODFObUwybElGbVBIS1YzcXpQRGlfRkktTjFkVW95VzhvNElGVTFadEhBTC1jTWJsUFA?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 3,
+          "title": "【权威发布】控需求拓水源优配置 淄博构建水资源节约集约保障体系",
+          "source": "鲁网",
+          "pub_date": "2026年12月17日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzY05TbWh1bnVQUGxEdXhmXzkyWi1mM2FQcEZ6aFJJVjM4OVhlLWdiVVJGUElJMG5RQS10VzRKQk5JWHFqNUxXS2tpWWo5eFVhck5qYnJLVko3T1VsdDNJZ1MwMVpUOU9yLXo0?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "江西都昌：织密城乡供水网 甘泉润泽百姓心",
+          "source": "央广网",
+          "pub_date": "2026年12月17日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0R0x1LUh2aHE5NkluRFY0V1R5VURQNzNHVFdOUzVhX2tUSzFYb3UxVGV3MlFJa2p5bG9RT3BVSlNuSmlFdUNiTnhwR0RSMzl2M1Z6aGhfLVAxbGhjV1FiaU5zVWkzcG01Rldud19R?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 5,
+          "title": "行走的思政课：千年鱼塘边，浙江水利水电学院大学生算了两本账",
+          "source": "中国教育在线",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54Zk1vV2Z3YWFfNkVFX1RtOTlJbU50ZFAtMUJsWUhESFI4QlBnNjBLejRSSkdBZmNJbExTdm9lMU93UkhraURSRDFsUjFTX3dRZlJlLU9UV09oc3FmajJPY0hGYWJ4UjduUkQw?oc=5"
+        },
+        {
+          "id": 6,
+          "title": "连江县水利局开展行政检查信息录入培训会",
+          "source": "中新网福建",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kWVVPeFp1TDlLU1VwTHJRTzBOV0lnZTdyNDBoSUU3OFFWM19XRXFlbGUzZHcyeVVkSlFoN3lwbjhDQm8zOUlrLW42aEF1cGhEc2pZRDdwV3hnclVVemNnSDg1TTRTZUF1ekcxTlVWQW9udw?oc=5"
+        }
+      ],
+      "水利工程": [
+        {
+          "id": 7,
+          "title": "【城建】投资29.69亿，可研报告获批！福建新建一座中型水库",
+          "source": "Sohu",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlowdkhRLUZSWHdNcHRzamlIcTdPVkVnMERSS3FXbVkwczZHNkxHbnU2NmxwdWRsaFZOUDRYblZHckNjVFJRZ0ptT3p5YXVqcFFOWXA2b1d0T2RvZEtCcjJ1Ni03UmNqNnpNeTFhNUcxYlhHWlFSUURzSnJreDh6YU9SbXgyZnh6?oc=5"
+        },
+        {
+          "id": 8,
+          "title": "湖南日报｜云溪区高标准农田“建管皆好”",
+          "source": "华声在线",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zaEtpeUFYamFwY0xVdUNLNU5nZVZKMEMyRkZCaW1ob24yUG9kTlRNOWtza2RxZHdZaWkzLTFZa3ZHbGdtX1JJakpLWjVkcG0zNFQwNDVoVE1lUGs?oc=5"
+        }
+      ],
+      "政策法规": [
+        {
+          "id": 9,
+          "title": "深学新《中华人民共和国水法》 提升水行政执法能力",
+          "source": "中新网福建",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lNFdzTUN0a2NIdDBDM09zdklQcXRRcGVJUDV3dWRhZUthQmlFbUtJNi00MGZ5N0lMakhMRm54Q3Nvc2lUWTNCbm9WYmllU3I0OTFBRWtyV1FhbHNOZGVOZE9jVkRhNk5MSm5HNFBRb2NVdw?oc=5"
+        },
+        {
+          "id": 10,
+          "title": "支持固定资产贷款余额超1亿元 江苏中行助力国家水网建设",
+          "source": "风闻",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwWTJpQW5WU1dVajRzTHAxVDRSMnVUTEQ0VFh0SmY4Ql92dUMtTWpRd3hTeUtJejBWQnRGVG9takJ3cUZabDM4RVlicU5ibkFrc081X0JkTUNGR0U?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 11,
+          "title": "泰州市姜堰区梁徐街道：聚力绘就水美画卷 共建共享幸福河湖",
+          "source": "央广网",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jNE9lRHp2M2ZaSTV6UFBZejctRzRyQ3RPWmgxaENjbDNuNlZoeEcya2FHX3lSdlFOcjNKZHoyY0t5S1pvQ3NQRU1rU2RaM0hHdlpBWlpMc1RpZzNhV2NMM2dYdnQzVmpP?oc=5"
+        },
+        {
+          "id": 12,
+          "title": "擘画“潜龙入湾水墨华章”新画卷 龙湾全域幸福河湖建设提质见效",
+          "source": "温州新闻网",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmbXA2UmRwV0pmZjUyQ2JJaGlCWnBaa29VRHdYcUZMX0RCMlp3ZkJPbmZZNEI0cFhWY3g1NGhJUGx4bEhOcGU3dnJtTm12TkdNU3NQcEFpdDR2Z3lleXAzOEVXMVY0V3ZqWTZBeg?oc=5"
+        },
+        {
+          "id": 13,
+          "title": "周伟调研美丽河湖保护与建设项目推进情况",
+          "source": "常州市人民政府",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4Sk1Ja2Npekhna25jYklUSnQ2NmpYSDhPRTBCNWpXQ1BwMHNKaHgwN0dBTm16RkxpTmNmX3REZEtyYXRPMGlFODlkN1ZKaEJBdHZSbkRUTUVJRm9ndGlERw?oc=5"
+        },
+        {
+          "id": 14,
+          "title": "北京探索多样化路径，一系列河湖复苏实践为国内首部河湖复苏标准提供样本",
+          "source": "新浪新闻_手机新浪网",
+          "pub_date": "2026年12月18日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBa3l5WnJYRjRhcWNLUUY4U29RWm1zUy1zZDJCUnZfdnZWNW1vdDIzVlNWc0h0ak1HaWREYndCOEFSZWk1MFF5NHBqM3pfOEZQLU9pMEt0NWRTZkV2SE1pckFqaWUxT2lHOGNVNVJDU29mcUdMUkE?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月18日",
     "news_date": "2026年12月17日",
     "update_time": "2026-12-18 00:00",
