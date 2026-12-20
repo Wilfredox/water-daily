@@ -1,64 +1,35 @@
 {
-  "date": "2026年12月20日",
-  "news_date": "2026年12月19日",
-  "update_time": "2026-12-20 00:00",
-  "total_news": 9,
-  "category_count": 5,
+  "date": "2026年12月21日",
+  "news_date": "2026年12月20日",
+  "update_time": "2026-12-21 00:00",
+  "total_news": 6,
+  "category_count": 4,
   "news": {
-    "水资源管理": [
+    "综合要闻": [
       {
         "id": 1,
+        "title": "水利部首次开展泉水评价工作 系统治理让清泉复涌",
+        "source": "央广网",
+        "pub_date": "2026年12月20日",
+        "content": "",
+        "impact": "对水利行业发展具有积极推动作用。",
+        "full_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Hbkljb3FMY0RMWDFnc0dheUcxMzRUbmVyQlJsMHpwY3NuWW5RUTZFVm5sRjVnMFlqX0pCWlJfR1JRbk13YmlDYTdTVTMzN1FXbDRDWnV5QlBvU1JuNk5wa3BaRDEyZGlxUVE?oc=5"
+      }
+    ],
+    "水资源管理": [
+      {
+        "id": 2,
         "title": "首部河湖复苏行业标准融入北京实践 北京引水入城全力促进河湖复苏",
         "source": "北京市人民政府门户网站",
         "pub_date": "2026年12月19日",
         "content": "",
         "impact": "有利于推进节水型社会建设，保障供水安全。",
         "full_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oLVpQVWdhcV8wc1c5WUxSTUl2S0t2NVJXazB3ZTl0dGdQdzBMWVM2LWNtM3Q2OURDSVZxa3lOVXJjQlphNHRCWmRXRUctMWlxb294QWJRQWRhaDBMa2dKU3JWLWZVd0FwdVpWWV9CdUw5WkhE?oc=5"
-      },
-      {
-        "id": 2,
-        "title": "屈家岭水投公司推动城乡供水一体化",
-        "source": "新浪财经",
-        "pub_date": "2026年12月18日",
-        "content": "",
-        "impact": "有利于推进节水型社会建设，保障供水安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvVHp3Y3paVm5hUUNUSGExY1o4WmVlVGZoWmZmTXA0UUNyTDB5UGVCVUNEOHItOVRzaXBPY2FHR0VfV2E3U3Y1WHhLdjJfQ2QzQXZnRTh0YVlHRXJkZWNOTTVBNmFXcW5ZcnFiNEJKNA?oc=5"
-      }
-    ],
-    "综合要闻": [
-      {
-        "id": 3,
-        "title": "连江县水利局开展行政检查信息录入培训会",
-        "source": "中新网福建",
-        "pub_date": "2026年12月18日",
-        "content": "",
-        "impact": "对水利行业发展具有积极推动作用。",
-        "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kWVVPeFp1TDlLU1VwTHJRTzBOV0lnZTdyNDBoSUU3OFFWM19XRXFlbGUzZHcyeVVkSlFoN3lwbjhDQm8zOUlrLW42aEF1cGhEc2pZRDdwV3hnclVVemNnSDg1TTRTZUF1ekcxTlVWQW9udw?oc=5"
-      }
-    ],
-    "水利工程": [
-      {
-        "id": 4,
-        "title": "【城建】投资29.69亿，可研报告获批！福建新建一座中型水库",
-        "source": "Sohu",
-        "pub_date": "2026年12月18日",
-        "content": "",
-        "impact": "将有效提升区域水资源调配与防洪排涝能力。",
-        "full_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlowdkhRLUZSWHdNcHRzamlIcTdPVkVnMERSS3FXbVkwczZHNkxHbnU2NmxwdWRsaFZOUDRYblZHckNjVFJRZ0ptT3p5YXVqcFFOWXA2b1d0T2RvZEtCcjJ1Ni03UmNqNnpNeTFhNUcxYlhHWlFSUURzSnJreDh6YU9SbXgyZnh6?oc=5"
-      },
-      {
-        "id": 5,
-        "title": "湖南日报｜云溪区高标准农田“建管皆好”",
-        "source": "华声在线",
-        "pub_date": "2026年12月18日",
-        "content": "",
-        "impact": "将有效提升区域水资源调配与防洪排涝能力。",
-        "full_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zaEtpeUFYamFwY0xVdUNLNU5nZVZKMEMyRkZCaW1ob24yUG9kTlRNOWtza2RxZHdZaWkzLTFZa3ZHbGdtX1JJakpLWjVkcG0zNFQwNDVoVE1lUGs?oc=5"
       }
     ],
     "政策法规": [
       {
-        "id": 6,
+        "id": 3,
         "title": "织密现代化水网！丽水发布“十五五”水利重大基础设施建设规划",
         "source": "凤凰网",
         "pub_date": "2026年12月19日",
@@ -67,9 +38,9 @@
         "full_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HN1pKTWdzTlVsYlR0cW0xTjFNel9zQ3JNa0VGN2hfZ0lhMjRSVGo2SHIyajVTYlAwRUtYUlM5SmE2X25OR1FMbk5B?oc=5"
       },
       {
-        "id": 7,
+        "id": 4,
         "title": "应对低温冰冻天气，广东省水利厅及时印发通知部署防御工作",
-        "source": "huacheng.gz-cmc.com",
+        "source": "广州日报新花城",
         "pub_date": "2026年12月19日",
         "content": "",
         "impact": "将进一步规范水利管理秩序，推动依法治水。",
@@ -78,22 +49,22 @@
     ],
     "水生态环境": [
       {
-        "id": 8,
-        "title": "【奋楫争先 五年答卷】江苏：筑牢水网根基 守护河湖安澜",
-        "source": "紫牛新闻",
+        "id": 5,
+        "title": "幸福河湖+30，苏州累计建成超3000条",
+        "source": "苏州新闻",
         "pub_date": "2026年12月19日",
         "content": "",
         "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oSlYtTlJSYVZobE5UT0FfSS1LWkY1MHpydExfcUdEX0lJdUF6SzZhbDNsYjR0eF83WFhjYTZlVTRRYUJYTkhHZ0htREQ4WHpnNnk4Q0RXSm9KOVhfUEZXanFBc21LdzBH?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Qb3FicThaVlZ0UF9wbHdqWXFwcEd1allHUlVaY1AtM1RoSTVvUHhGY2xRTmowQ3NuRjZSQVhjcElyZlItazFhRHRXcldvOW5hbGQ3UFk0SzJjMTVHMHZvRUZ3?oc=5"
       },
       {
-        "id": 9,
-        "title": "陕西河湖库保护治理有了统一指南！2027年1月起施行",
-        "source": "新浪新闻_手机新浪网",
+        "id": 6,
+        "title": "“长河观柳”盛景回归！北京这条千年御河获评全国美丽河湖",
+        "source": "京报网",
         "pub_date": "2026年12月19日",
         "content": "",
         "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVdJVzg1WHNjU2YwQzM1Nm9lT05MdEZPTTdsZlNOSHdtSWowU0JvaTFsMUwwc2JYcE5JdHoxSFhTSkxZZFlNSzZBbGpOdG1seGJrajRta0RNQU1NVVhOMXhnZU81Wi1CN1NwSU9sQTI4X3RUYzk3Q2t4SGtTUE4zOTQxOVcweTBTblg1YmV3YjhDN2VTeGpVUUFkRmRRTS1EYkE1Mjc3aV9ZOGtubVBVeHlpRGRBQ01jVkZFYzBJTjZfZS1qUzZhejNHSUZsTU1ILVZmYmd4bDlEQQ?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NYnJJT1ZqUFhhRGdubUdRS1VoYXd5QWhrQURYNUY5V2tJbTBGUmpUU3JSZEE3OFhPVnZQNWdLdmpteUVPeFhKQmVpVUppTTFwX0pZV1ZFSFVPX1ZBWDdmLVBlWlBTNXM4WUg3OVVxUjBLZw?oc=5"
       }
     ]
   }
