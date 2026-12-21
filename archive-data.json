@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026年12月21日",
+    "news_date": "2026年12月20日",
+    "update_time": "2026-12-21 00:00",
+    "total_news": 6,
+    "category_count": 4,
+    "news": {
+      "综合要闻": [
+        {
+          "id": 1,
+          "title": "水利部首次开展泉水评价工作 系统治理让清泉复涌",
+          "source": "央广网",
+          "pub_date": "2026年12月20日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Hbkljb3FMY0RMWDFnc0dheUcxMzRUbmVyQlJsMHpwY3NuWW5RUTZFVm5sRjVnMFlqX0pCWlJfR1JRbk13YmlDYTdTVTMzN1FXbDRDWnV5QlBvU1JuNk5wa3BaRDEyZGlxUVE?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 2,
+          "title": "首部河湖复苏行业标准融入北京实践 北京引水入城全力促进河湖复苏",
+          "source": "北京市人民政府门户网站",
+          "pub_date": "2026年12月19日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oLVpQVWdhcV8wc1c5WUxSTUl2S0t2NVJXazB3ZTl0dGdQdzBMWVM2LWNtM3Q2OURDSVZxa3lOVXJjQlphNHRCWmRXRUctMWlxb294QWJRQWRhaDBMa2dKU3JWLWZVd0FwdVpWWV9CdUw5WkhE?oc=5"
+        }
+      ],
+      "政策法规": [
+        {
+          "id": 3,
+          "title": "织密现代化水网！丽水发布“十五五”水利重大基础设施建设规划",
+          "source": "凤凰网",
+          "pub_date": "2026年12月19日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HN1pKTWdzTlVsYlR0cW0xTjFNel9zQ3JNa0VGN2hfZ0lhMjRSVGo2SHIyajVTYlAwRUtYUlM5SmE2X25OR1FMbk5B?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "应对低温冰冻天气，广东省水利厅及时印发通知部署防御工作",
+          "source": "广州日报新花城",
+          "pub_date": "2026年12月19日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2hCUzdRTmZCdU1rMFVLS0hZZ3BZMDFmNGZxR2hlWGZaN1NBeEgxaUFRMW5OWnVMbHg3REpPLXVPeHZtUVRXNExoZFRMRi1EYzk4OWtLblE4WUVSVE4wdzNCcTBqaFlfc3R2ZWhtU2NOWHJqOUs1UktxQnVSOWwzXzI0YjhkYkxybUE?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 5,
+          "title": "幸福河湖+30，苏州累计建成超3000条",
+          "source": "苏州新闻",
+          "pub_date": "2026年12月19日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Qb3FicThaVlZ0UF9wbHdqWXFwcEd1allHUlVaY1AtM1RoSTVvUHhGY2xRTmowQ3NuRjZSQVhjcElyZlItazFhRHRXcldvOW5hbGQ3UFk0SzJjMTVHMHZvRUZ3?oc=5"
+        },
+        {
+          "id": 6,
+          "title": "“长河观柳”盛景回归！北京这条千年御河获评全国美丽河湖",
+          "source": "京报网",
+          "pub_date": "2026年12月19日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NYnJJT1ZqUFhhRGdubUdRS1VoYXd5QWhrQURYNUY5V2tJbTBGUmpUU3JSZEE3OFhPVnZQNWdLdmpteUVPeFhKQmVpVUppTTFwX0pZV1ZFSFVPX1ZBWDdmLVBlWlBTNXM4WUg3OVVxUjBLZw?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月20日",
     "news_date": "2026年12月19日",
     "update_time": "2026-12-20 00:00",
