@@ -1,5 +1,114 @@
 [
   {
+    "date": "2026年12月27日",
+    "news_date": "2026年12月26日",
+    "update_time": "2026-12-27 00:00",
+    "total_news": 10,
+    "category_count": 5,
+    "news": {
+      "政策法规": [
+        {
+          "id": 1,
+          "title": "国家发展改革委、水利部、工业和信息化部、住房城乡建设部、农业农村部、市场监管总局联合印发重要《指导目录》",
+          "source": "搜狐网",
+          "pub_date": "2026年12月25日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVN1b3BLeGNBR1p2Q0oxQmo1dlFqbHhmNWRuYUhUUDJQa05mU1ZSMVg5dGZXdVhQWFVZUHc4c0d5OGY4WV9Kb0Q0dDBfWDNiMFRkaXBwdWR6VTdvODktOS1OVUFJRnpjSFhpbF80clk0a1ZhY0ZxaGMxUjZXSGFaT1Q1X3hkRklWOHI1eQ?oc=5"
+        },
+        {
+          "id": 2,
+          "title": "德州市水安全保障“十五五”规划印发实施！聚力七大重点任务，绘就现代化水网新蓝图",
+          "source": "鲁网",
+          "pub_date": "2026年12月25日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Yb1lWUzNBYkZOYVZweU0tZVZYRVNpQzN6V3F1WDc1NENfLTBGRHpUTFY2YVJnanJZVHdEdW5QRHBjWV92WFB6NjJnWUJMUGpDQnUwQlZjd0YtY3FQRF9XOTdyWnV2SERHR21zdVd3?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 3,
+          "title": "洛浦县水利局项目建设提速增效 为县域高质量发展提供坚实水保障",
+          "source": "中新网·新疆",
+          "pub_date": "2026年12月26日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ256STBYbzhYNFFWOTM3MVQyWnRrTV94RFJUNXZoVmpVYS0tWU01a3dId1h0ZDB4V2t1T0JPcURyUXlWWk5vZFVPQjQyQ3c3NjBIS2Z3OW8yLTNmYU4xRi0weHJ4UnBFZnNhZ21qLW1icFptVXZhZG9VMGZuUlBYT3Z6aw?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "钱江水利(600283.SH)：拟公开发行债券不超20亿元",
+          "source": "AASTOCKS.com",
+          "pub_date": "2026年12月25日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUtXSkgwdWJyb3lScjQ2bmN6c2IzWFptdDJvNGJ1UUdQRHlaU2lwdjZyU3l6UGtHdlR4dlVRa25MU2ZobEJnbnhmcFdSTDZHWEJaUTJQVFdpd2lOeTdPQTJ4SEdRQlpqV1VxQzJUdGhIRnNORmVUcXpuNlBmanU0b2gxZ2JXVDBxUVdFeDRhZkdpYWZTWE9CTkMzR2VLbVo2ek15WFp3?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 5,
+          "title": "达州出台节水新规：节水成效突出的单位可获得奖励",
+          "source": "四川在线",
+          "pub_date": "2026年12月26日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43Y1Z0a2hBUWFiRzlhV09JU3RIMXpjY2pXMGNOcXloVzNfYW9feHpUT211R0xrZmw1ako0N0NhaFMzYnlYNnpjQVFHUXJpcWdZX21PdzNLdXVKLXVvX01HMTlB?oc=5"
+        },
+        {
+          "id": 6,
+          "title": "肯尼亚南迪郡启动Kapno供水项目一期建设招标",
+          "source": "维度网",
+          "pub_date": "2026年12月25日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwUVppbXVnWVcwWW9lSFJlMjYxaFFjeDJVSTE4WjlpeXBVdFUxZ193RjlDMWhHanZCeW02T0QyTk9SMEhNT1AwU2NORE9ZcFNNLVUxLTZFNWM?oc=5"
+        }
+      ],
+      "水利工程": [
+        {
+          "id": 7,
+          "title": "4000余户入住新居、2000个岗位家门口就业！沂南“三区同建”做好双堠水库移民安置",
+          "source": "鲁网",
+          "pub_date": "2026年12月26日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SNWl1U3Izc1V2VFJxdU9VWVZKQzFZLWE2dHYxVlVqOURzWU45bE1xajZpWGwtcS13dDRmSE9vSjFUYm4tNzRwRVlGSkxHMDhnbTlPRV85VUhXbEc0S2NFdjlVNFRpT2wxRHoxM05R?oc=5"
+        },
+        {
+          "id": 8,
+          "title": "基本建成现代化智慧灌区！“十五五”德州将实施潘庄等4座大中型灌区现代化改造，夯实“吨半粮”水利保障",
+          "source": "凤凰网",
+          "pub_date": "2026年12月25日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uSnRlOTYyU2NwZ2dKOHltdUVZQm51VlY4LVkwT05LMGFIc0h2QlFUclNSV0pvUGtTeFRMdU1LcG10TGtkTEFPY19abGE?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 9,
+          "title": "十年河湖长制，如何让千湖之省焕发新生？",
+          "source": "湖北日报传媒集团",
+          "pub_date": "2026年12月26日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PeG9sdUh5ZV9mQk5Qc284WExCUEtQVjNSY1drX0ZIXzZ6UmwzaDhpckhPeXBsbGRLZDBxSzd5aEN2V0c2SEhpNE13MVVVMElsQzQwdDhyMDg?oc=5"
+        },
+        {
+          "id": 10,
+          "title": "全省已建成逾八千公里美丽幸福河湖",
+          "source": "正观新闻",
+          "pub_date": "2026年12月25日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02RXAxVHZEYm9idGdZSmduMTNKX1ZXLWRyeFI0ZExPZVF3Q1VJeWJPVGhfUGtFQ2hQNTVtVU1xYkw2VDdkSW5kR2QzM1VqenNSdDFGcy1Ydkc?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月26日",
     "news_date": "2026年12月25日",
     "update_time": "2026-12-26 00:00",
