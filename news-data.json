@@ -1,90 +1,110 @@
 {
-  "date": "2026年12月28日",
-  "news_date": "2026年12月27日",
-  "update_time": "2026-12-28 00:00",
-  "total_news": 8,
-  "category_count": 5,
+  "date": "2026年12月29日",
+  "news_date": "2026年12月28日",
+  "update_time": "2026-12-29 00:00",
+  "total_news": 10,
+  "category_count": 6,
   "news": {
-    "水利工程": [
+    "防汛抗旱": [
       {
         "id": 1,
-        "title": "4000余户入住新居、2000个岗位家门口就业！沂南“三区同建”做好双堠水库移民安置",
-        "source": "鲁网",
-        "pub_date": "2026年12月26日",
+        "title": "“十五五”时期，北京将高标准建设五大流域防洪工程体系",
+        "source": "北京日报",
+        "pub_date": "2026年12月28日",
         "content": "",
-        "impact": "将有效提升区域水资源调配与防洪排涝能力。",
-        "full_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SNWl1U3Izc1V2VFJxdU9VWVZKQzFZLWE2dHYxVlVqOURzWU45bE1xajZpWGwtcS13dDRmSE9vSjFUYm4tNzRwRVlGSkxHMDhnbTlPRV85VUhXbEc0S2NFdjlVNFRpT2wxRHoxM05R?oc=5"
+        "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+        "full_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS05hNlBIVXp6enBrNWdZUVdZNHJFQjExY3A4UG91STlabXFRRlhGQVY3cWlDOF8xOG9ZV3QzZGpWM1VWOWcxNjVhWlltd3lwalM0eG9GaWZfd1NyWDh4M055SXVva0Jpak9XS25ZUE14bW1remdnb2lwb2VHUGdZUA?oc=5"
       }
     ],
     "综合要闻": [
       {
         "id": 2,
-        "title": "正和生态（605069.SH）新增一起对外投资，被投资公司为盈泽（北京）生态水利工程有限公司_公司新闻",
-        "source": "证券之星",
-        "pub_date": "2026年12月27日",
+        "title": "北京市第三批水利遗产名录公布，水利遗产增至17处",
+        "source": "新京报",
+        "pub_date": "2026年12月28日",
         "content": "",
         "impact": "对水利行业发展具有积极推动作用。",
-        "full_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JSmwxY0VqRGVWRkdGSUl1SmhILUd5bFEtY2ZaOTg3ZDBDWTU0YUk4b004YWZYZTdYandIeTlxY25pQ1NZM3UtVHdMeXRKbGhreGptQ1k2M1BLZlJCTWoyMHBRVmw?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYzJaSE1JdHJtN2JvT1BqeFJvRUktM0JWQTZKVzRWQ19qNVAxdWxTVVQ1eWJHanV2THh6YW5YaVdGWGxUc1dtYk9mVXpKSmo5Tl9aZlhBWU16NmZHWmxzcDZpOWY?oc=5"
+      },
+      {
+        "id": 3,
+        "title": "聚焦治水利民，四川这场会议给出了什么样的“路线图”？",
+        "source": "四川新闻",
+        "pub_date": "2026年12月28日",
+        "content": "",
+        "impact": "对水利行业发展具有积极推动作用。",
+        "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WbDNhU21SSklKUlRCVzY3QzNSVXNDY0FFNkdzSzBoeDlwaFJvM29pRzZDdUZzeEd2eFBuN21fSlBpUHAwNDZNbWp6UkFRT1RVVmtPbUJnOW5yYjhwMmVpNnNodw?oc=5"
+      },
+      {
+        "id": 4,
+        "title": "加快建设水利强省 服务国家发展大局 以治水利民新成效开创治蜀兴川新局面",
+        "source": "四川日报",
+        "pub_date": "2026年12月28日",
+        "content": "",
+        "impact": "对水利行业发展具有积极推动作用。",
+        "full_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZRGFDaVJTeWRYbjZmNC1HTFMwS0ZMMnFLT253QzNmUkQtYzdWdTZNam84ZTB0RkktSW1va0J0eXBhSG9icld5UnZLX05wWlZQd3dEbFlMaDlrVkczZnFqeUNFX1ZwdlJEQ0E?oc=5"
+      }
+    ],
+    "水利工程": [
+      {
+        "id": 5,
+        "title": "临朐县水利技术服务中心关于临朐县2026年中央水库移民扶持基金（资金）项目设计及监理、施工招标代理机构选取公告",
+        "source": "半岛网",
+        "pub_date": "2026年12月28日",
+        "content": "",
+        "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+        "full_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45dWZ4cDV5OEFHUTNGVUcxQ0NNQTlrR3ZwMjJpMWFxM1ZaQUh6ZWJiWC1uVmJBTVZ3RGlBQ0xCWlFnUE94M25YMHRKaVdFam1FbjVIMTVDQXRoZ3Et?oc=5"
       }
     ],
     "水资源管理": [
       {
-        "id": 3,
-        "title": "达州出台节水新规：节水成效突出的单位可获得奖励",
-        "source": "川观新闻",
-        "pub_date": "2026年12月26日",
+        "id": 6,
+        "title": "省级国资拿下！贵州11.81亿城乡供水一体化特许经营项目中标结果出炉",
+        "source": "中国水网",
+        "pub_date": "2026年12月28日",
         "content": "",
         "impact": "有利于推进节水型社会建设，保障供水安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45QWtid0kwcVdJQjRLR05qVUVXdl96Q3dWejVEb1c0SGJMdnZVRkJtanViRk5ILXNUMTZJNWRjNF93bWxhSkdSd2dhYUtFZw?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFX2E4ajVOYUppcDZkaVgxN3l4UnBjUVEzaTZVSXhHYUtQd3UtSFpTN0JlYUFXNXBJQTYyTnpVZG5nbF85T29uWkdWRUZlcnU2RWZsZw?oc=5"
       }
     ],
     "政策法规": [
       {
-        "id": 4,
+        "id": 7,
+        "title": "全省水利监督和安全生产业务培训班在宁举办",
+        "source": "中国水利",
+        "pub_date": "2026年12月28日",
+        "content": "",
+        "impact": "将进一步规范水利管理秩序，推动依法治水。",
+        "full_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVEtxNXZkU3VGNmhaQS01cDNIM29nTjlpcDAzeDByM0FsWkV6OGtENU1scUNXVVcySTJnbThQaEVDZ2tCNURkQjFKdXVJcHVjTjVZdUZia0EtajlxcTctbkp1ZXRRSFZON2hRdDZabHd4YTZoVTZDMlFFaw?oc=5"
+      },
+      {
+        "id": 8,
         "title": "通脉织网，兴水润湘 ——湖南“十五五”水网建设全面提速",
         "source": "华声在线",
         "pub_date": "2026年12月27日",
         "content": "",
         "impact": "将进一步规范水利管理秩序，推动依法治水。",
         "full_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TDl5b1JZNG0xYlJtNUVaZDVHYlFCMUpaYmVBcnJvVmZCZkRtSXpxM2V0dEJPOWowNlVZOEx4U04tbkdIOGNtVnFXbTJCZUhGNGFTOTBsLXRKdWs4Zkdv?oc=5"
-      },
-      {
-        "id": 5,
-        "title": "江西首部世界灌溉工程遗产保护专项法规明年1月1日起实施",
-        "source": "凤凰网江西",
-        "pub_date": "2026年12月27日",
-        "content": "",
-        "impact": "将进一步规范水利管理秩序，推动依法治水。",
-        "full_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xVUtXOS1qVm1saDZTTU1PMmdBdTBIV0dUSmxyUXRySUthRDYwd05WbW5wOEF3SldaVWVSeEtQem5ZdmlGWWpkcGp3?oc=5"
       }
     ],
     "水生态环境": [
       {
-        "id": 6,
-        "title": "甘肃全面推行河湖长制十周年 陇原河湖面貌实现历史性改善",
-        "source": "央视网",
-        "pub_date": "2026年12月27日",
+        "id": 9,
+        "title": "饮用水水源地新国标配套监测规范和评价办法正加紧制定",
+        "source": "京报网",
+        "pub_date": "2026年12月28日",
         "content": "",
         "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1veGd6SDh5cUJENzlVM0E1SHhsTldLMHJNYnlwREE0blM5LUJNVjlmYzJvSmMzVHJudzl0Q09QMUlxZVdabWxhNU1IWjhsbFNrOVZnNldnTUZ6M0FoRk1fVTBGR1hrWEJubXN1WFFQNEkwRFp2SEY5MkF3?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KUzNDMWNqMkFkbTNZdW9QLTM3QTNZdDRGamhhUUtOYV9SWFZsdHIzb1M2WUdKemM1LXprTUNNbjVBNElVLU9BNTRKMGpSazVtTlhEclhpclY2czhibGc?oc=5"
       },
       {
-        "id": 7,
-        "title": "总投资约1.63亿元 广东省岐江河幸福河湖建设项目获批",
-        "source": "凤凰网",
-        "pub_date": "2026年12月27日",
+        "id": 10,
+        "title": "两会答卷·一份提案的回执丨加大小流域整治力度建设幸福河湖",
+        "source": "ThePaper.cn",
+        "pub_date": "2026年12月28日",
         "content": "",
         "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PaEYwM0JBNmJJWmNteExhTXB5d1hiSWRQcUtJWEczT1JtYXhoV3RheVF4VEUyUDFwVDRKbXhUVTlqZTRUNnhOQXlR?oc=5"
-      },
-      {
-        "id": 8,
-        "title": "我国建成700多个美丽河湖 ，清水绿岸加快走进百姓生活",
-        "source": "珠海网",
-        "pub_date": "2026年12月27日",
-        "content": "",
-        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tb3BPNjlYaU82enRiaV92T3B4ZEdZUEtWMGF6Y0UwMGFobXJlT1p5U0dFNDFxN004VGh1c0tJS2xtQmFzd2p4TnFwanBLbHZGMzVxQWtwN09mNTltWTMwZWhWUnNhX2RlUDFIVG9BaHF2T1dBdy00?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QS1ZIYlpDMGxOYmFHdEtjUld5Tk5tdGJBQXhlbHNEWk5GRzhybkdBUW00dWJaT3pOTmV1Q1pURW5fM1RmREdxUGxGVmIyRC10OTRrMmdmOVd5UHlTVFp5bQ?oc=5"
       }
     ]
   }
