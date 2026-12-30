@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026年12月30日",
+    "news_date": "2026年12月29日",
+    "update_time": "2026-12-30 00:00",
+    "total_news": 11,
+    "category_count": 6,
+    "news": {
+      "防汛抗旱": [
+        {
+          "id": 1,
+          "title": "水利部召开超强厄尔尼诺防范应对专家座谈会，多流域部署水旱灾害防御工作",
+          "source": "ThePaper.cn",
+          "pub_date": "2026年12月29日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NUVdmb1lPaWF5NWlHaEE4UGRaU1dZLURYN3J3UUZRTXRmbWxCVnh6ODlTdU5NTWQzSnJERFpTeWNUS191Ylo2Umk1ZDZLLTJTU0ZsdU4zc2hiRWJnU3B6Vg?oc=5"
+        },
+        {
+          "id": 2,
+          "title": "提升水文气象预报能力 为2027 APEC“越南年”提供服务",
+          "source": "Vietnam+ (VietnamPlus)",
+          "pub_date": "2026年12月29日",
+          "content": "",
+          "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hNnQ3akNzcjYxeHppUmoxbERCd01nQnEwS3RIdEVkRC1HWUxJXzMwX2xqTDRNNzBxNmh4RVN2NE5wVUxIVWZhc3RJT21rdkNTM2JGTW52aXo0N2Yz?oc=5"
+        }
+      ],
+      "水利工程": [
+        {
+          "id": 3,
+          "title": "总投资73.8亿元，河南又一重大水利工程通过竣工验收",
+          "source": "大河财立方",
+          "pub_date": "2026年12月29日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xQktuS2ZITGdmcGNQV0lOamtOcjN6eHN5MnlHQml0dTE2bm5IN3ZqcV91Mi1zQk80WEZXc3l1VTZVTkQ0UUVxMzhEalVrLS1YU0E?oc=5"
+        },
+        {
+          "id": 4,
+          "title": "又一重大水利工程通过竣工验收",
+          "source": "caiwennews.com",
+          "pub_date": "2026年12月29日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02ZjJmS3E2R0MxSndOMlVGaTVNU3d2aERUSUNxeHNQOFFCUmd5MWZKRV9SMHdOd0RfRlZ1aWFBY2otdnRvM09mNlA2eWk1RmhfaUVaSDlwbmFhSklJ?oc=5"
+        },
+        {
+          "id": 5,
+          "title": "三峡试验坝陆水水库除险加固工程完工- 湖北日报新闻客户端",
+          "source": "湖北日报传媒集团",
+          "pub_date": "2026年12月29日",
+          "content": "",
+          "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+          "full_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fcDAtWnNqQm1JSkhWM0dLY1M4N25TTU9BWmp6ZkZLekhLa3FMT05GRWc1eUxuZ1FSaVVuU1NuSnREM3k1MVNZSWpEdGszWU9tLTJ1dUZ3dy0?oc=5"
+        }
+      ],
+      "水资源管理": [
+        {
+          "id": 6,
+          "title": "省级国资拿下！贵州11.81亿城乡供水一体化特许经营项目中标结果出炉",
+          "source": "中国水网",
+          "pub_date": "2026年12月28日",
+          "content": "",
+          "impact": "有利于推进节水型社会建设，保障供水安全。",
+          "full_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFX2E4ajVOYUppcDZkaVgxN3l4UnBjUVEzaTZVSXhHYUtQd3UtSFpTN0JlYUFXNXBJQTYyTnpVZG5nbF85T29uWkdWRUZlcnU2RWZsZw?oc=5"
+        }
+      ],
+      "综合要闻": [
+        {
+          "id": 7,
+          "title": "正和生态（605069.SH）新增一起对外投资，被投资公司为北京和川泓境生态水利工程有限公司_公司新闻",
+          "source": "证券之星",
+          "pub_date": "2026年12月29日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93X00zOXM4N0Z5UUY3TWVRUHd0Z1FBMVFXLU95a2ZaR3V1U0dGdkFuNjN6Ym1jNHZJUGFGb1J2Ni1zS2F4blNsRnpXbksySnNFbVJMR25kenl1NnplNkh4TUJCZEw?oc=5"
+        },
+        {
+          "id": 8,
+          "title": "聚焦治水利民，四川这场会议给出了什么样的“路线图”？",
+          "source": "自贡网",
+          "pub_date": "2026年12月29日",
+          "content": "",
+          "impact": "对水利行业发展具有积极推动作用。",
+          "full_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Kd2ZpM3Y0ZDQtSU9KR0pYV2czaWlKd3ZHcDQ2RGw4MHZDMGxDN19NUHo5dXlBU2tUY0hDeEotc0VXaHdUZXEyN0wzVklMbEplbHc?oc=5"
+        }
+      ],
+      "政策法规": [
+        {
+          "id": 9,
+          "title": "全省水利监督和安全生产业务培训班在宁举办",
+          "source": "中国水利",
+          "pub_date": "2026年12月28日",
+          "content": "",
+          "impact": "将进一步规范水利管理秩序，推动依法治水。",
+          "full_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVEtxNXZkU3VGNmhaQS01cDNIM29nTjlpcDAzeDByM0FsWkV6OGtENU1scUNXVVcySTJnbThQaEVDZ2tCNURkQjFKdXVJcHVjTjVZdUZia0EtajlxcTctbkp1ZXRRSFZON2hRdDZabHd4YTZoVTZDMlFFaw?oc=5"
+        }
+      ],
+      "水生态环境": [
+        {
+          "id": 10,
+          "title": "“红棉守潮・青护湾区”——河长制十周年实践行：粤港澳青年共绘南沙水生态新图景",
+          "source": "广州日报新花城",
+          "pub_date": "2026年12月29日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzFMOW5hc1YyNDkwSGl0djNLZDRvOHdrOG9tYk9MOUJKT1YzT2ZOTXRzX3ZSMFNoNWJTZGVubDNaVWc5NFFzOTR6eGN5MjNNMWR5WHV0ajRNOTBmZWhTWE5RMHVMdjV3emhNQWtTYURkenVxenh0dnZabEJzcjJFdFNsSnZINEdWc3c?oc=5"
+        },
+        {
+          "id": 11,
+          "title": "饮用水水源地新国标配套监测规范和评价办法正加紧制定",
+          "source": "富途牛牛",
+          "pub_date": "2026年12月28日",
+          "content": "",
+          "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
+          "full_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzJES2NpTG8yLWRGQVh3cVY3cjBvMXV4YXJHSVpnUGxPRkdJby1yMmlSaUZjRlhuOFdZUmY0T2xxMUFQSHhnUVhVZC1qbjJncmVGcDFYYUJHamEyMkhnOW5SOFdfV2VhLWpuSHh3QUlDY0p6RUdycERQR1E1SGVwbTJ2Wm0zUEJ1NGVkUGJ0Z01yTVJ5UzNWRWJEamYwdlBsc3pYeHF0OE9Oc19QblRPODZkNnhoMnhwOHdRT1pR?oc=5"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026年12月29日",
     "news_date": "2026年12月28日",
     "update_time": "2026-12-29 00:00",
