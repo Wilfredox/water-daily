@@ -1,182 +1,155 @@
 {
-  "date": "2026年12月31日",
-  "news_date": "2026年12月30日",
-  "update_time": "2026-12-31 00:00",
-  "total_news": 18,
+  "date": "2027年01月01日",
+  "news_date": "2026年12月31日",
+  "update_time": "2027-01-01 00:00",
+  "total_news": 15,
   "category_count": 6,
   "news": {
     "防汛抗旱": [
       {
         "id": 1,
-        "title": "水利部召开超强厄尔尼诺防范应对专家座谈会，多流域部署水旱灾害防御工作",
-        "source": "ThePaper.cn",
-        "pub_date": "2026年12月29日",
+        "title": "北京将构建山区防洪减灾“一张图”",
+        "source": "北京日报",
+        "pub_date": "2026年12月31日",
         "content": "",
         "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NUVdmb1lPaWF5NWlHaEE4UGRaU1dZLURYN3J3UUZRTXRmbWxCVnh6ODlTdU5NTWQzSnJERFpTeWNUS191Ylo2Umk1ZDZLLTJTU0ZsdU4zc2hiRWJnU3B6Vg?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN2xOTkJKdm5qc2FxUzNWdk0xSWxSWkUyNHV3ZTRRTGVEcVAwTFJmX2VqNU1wb0QtMkUyeUNPM2tsTTI0bEFvU3Z0TkNOdHV2Rml6NUs3UWRGSU4ydkVVSGdsZEdhQVZTQlFMYmlPc0hpNVdlc1hlZVhRd3JwckIwOVJiU0ZqWnZFaEdOS2llb3RLVmtYTndWdmVucUNQbTNrZzZkZllPRk5TX3Nhcmc?oc=5"
       },
       {
         "id": 2,
-        "title": "提升水文气象预报能力 为2027 APEC“越南年”提供服务",
-        "source": "Vietnam+ (VietnamPlus)",
-        "pub_date": "2026年12月29日",
+        "title": "防洪安澜、水务惠民 北京发布“十五五”水务发展规划",
+        "source": "新华网",
+        "pub_date": "2026年12月31日",
         "content": "",
         "impact": "有助于提升防灾减灾能力，保障人民群众生命财产安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hNnQ3akNzcjYxeHppUmoxbERCd01nQnEwS3RIdEVkRC1HWUxJXzMwX2xqTDRNNzBxNmh4RVN2NE5wVUxIVWZhc3RJT21rdkNTM2JGTW52aXo0N2Yz?oc=5"
-      }
-    ],
-    "水利工程": [
-      {
-        "id": 3,
-        "title": "水网之“纲”落豫东 江水入淮润中原（开局“十五五” 河南谱新篇）——写在引江济淮工程（河南段）竣工验收之际",
-        "source": "新浪网",
-        "pub_date": "2026年12月30日",
-        "content": "",
-        "impact": "将有效提升区域水资源调配与防洪排涝能力。",
-        "full_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdW5Gb2pHNUwyaTcySWMzemNhQzBDVF9pd21EbEZ3bjhqcEE5ZjF0Z0w2ZGUzN21nRy1hZEI2Q01VbnQxYnVlTUc4cU5PajJWOE1KTmExM3BfWnFmc2hfZmpBbnhpZHNTXzNRQlR0U0toXzVzMTZmU1pDZzU4QV9vUUJ3?oc=5"
-      },
-      {
-        "id": 4,
-        "title": "又一重大水利工程通过竣工验收",
-        "source": "京报网",
-        "pub_date": "2026年12月29日",
-        "content": "",
-        "impact": "将有效提升区域水资源调配与防洪排涝能力。",
-        "full_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GNGRncW5iRU9oYkM1cEQ2T001Z0ktZE9FUUtSbGtnZ1pSXzdjUjZEWFdkMmVvY013MWNTSTlDVlhZX1FuWVFpWWExSTZLM2RybEZidlRwaERMd1FMVWc?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaNmdMT1RReTVOVjRPVUxuNjlHeVFQQ21zOEtISklYOWZKaVFVZEM3OWNHNVF1ZHBhYTI2T19vSVhVTmtuc2xBbFVJeFl0OC14Z3JwR0ZLM3d0V2xlZ0k4QkxnVTEtQW1qMnR4NE9wQmlNWjNwbUlkYi1wWQ?oc=5"
       }
     ],
     "水资源管理": [
       {
-        "id": 5,
-        "title": "柳城农村供水改造全部完工 群众饮水条件全面改善",
-        "source": "ThePaper.cn",
-        "pub_date": "2026年12月30日",
+        "id": 3,
+        "title": "坚持民生优先！聊城以水价改革优化水资源配置",
+        "source": "鲁网",
+        "pub_date": "2026年12月31日",
         "content": "",
         "impact": "有利于推进节水型社会建设，保障供水安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VNy1tcUdGUF84UkFYNVF4bkFxX2Npdy1FX2pTT0p2TXdUWlRZRUpuRlNiVVozcURHNlNma0F2MEtMbkVUVXRETHBYenE0TEwyYVN2LWpKUGlsbVFKVzZZWQ?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qVVc4OTdGVFIxRXRETHVmWFZOZzZtNnR1V1gzaTVidHJvWlpJbkdGNnc4ZUQxd0s5Mk90WUY5Y1M0RDFhSDlZQ2pfdlFfeTNSNVhtVnBPS05iZEMwRU13eUpBUU8zbF92MTNHWXlRX2J1Zw?oc=5"
+      },
+      {
+        "id": 4,
+        "title": "国家发展改革委等部门联合印发《节水型社会建设行动方案》",
+        "source": "中国水网",
+        "pub_date": "2026年12月31日",
+        "content": "",
+        "impact": "有利于推进节水型社会建设，保障供水安全。",
+        "full_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tYURIcDBLUk43Tm5pendpa2dsbXI4eEs3VlZ1bTBOTHE1V2NJRWg2N25SdTIyeXpxNmFVUHN0cXJyRFNFZmRjR3lWamYwek52OVRwdw?oc=5"
+      },
+      {
+        "id": 5,
+        "title": "聊城实施多项改革全面推进水资源节约集约利用",
+        "source": "鲁网",
+        "pub_date": "2026年12月31日",
+        "content": "",
+        "impact": "有利于推进节水型社会建设，保障供水安全。",
+        "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UTXJSX2duQzVMdnlPT0tMQjc4RzJBOXhIbUJtQmtMdExia1YwQ29RTFRPTEEtOVJXVUJSdUFtNGRQSmxnTjJaejgxZXpPSmhmSnN0aTItaUExNXJoUE5naGstNF9jZXNldlNmRWtVMUdKQQ?oc=5"
       },
       {
         "id": 6,
-        "title": "中国干旱区城市水资源配置优化——基于系统动力学模拟与多目标优化的耦合方法",
-        "source": "生物通",
-        "pub_date": "2026年12月30日",
+        "title": "落实“四水四定”！聊城创新推进水资源节约集约利用",
+        "source": "鲁网",
+        "pub_date": "2026年12月31日",
         "content": "",
         "impact": "有利于推进节水型社会建设，保障供水安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBReGV4dVlaRkR2blZIZDJMWFpyMW9CUTZQZHpINlJHYWRxYTd5S1I4VkZkOTFkUGJSUmRhcmFWWnI1eHE0MUwtNFdISWRXR1dHd1lOX1JSUjNXUWp4bF91X2w5N3dvbEZhTlZ2QWtR?oc=5"
-      },
+        "full_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeGpjSDBISnlaOHR2b1pKeFRFWU9fMTBlcW5sTUI2ZHo2WWpCdnJ1YjRrM2pkcGNIYmt5WGEyTTE3MG9aQUlJQTRQc09feVF6R2ItWktUR1N0VmpNTVpkeUxYOVAxUXNTZU9md1REOWFmdw?oc=5"
+      }
+    ],
+    "综合要闻": [
       {
         "id": 7,
-        "title": "北京十五五水务规划：新增供水能力52万立方米/日，再生水年利用量保持12亿立方米以上",
-        "source": "中国水网",
-        "pub_date": "2026年12月30日",
+        "title": "（经济观察）从“建工程”转向“育能力” 央地协同如何培育水利新质生产力？",
+        "source": "光明网",
+        "pub_date": "2026年12月31日",
         "content": "",
-        "impact": "有利于推进节水型社会建设，保障供水安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EclEtemF0ZzY4RGxwNW1CcnJBMXptckRTX3plSDVrNl9WSGJkYXBXQVc3dFdvNXJDeXA0WWc0dnFCYlFRenVMZk0zeFdyQVZtUERJOQ?oc=5"
+        "impact": "对水利行业发展具有积极推动作用。",
+        "full_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JcGUyZEtGOXplRFY5RmVoMUxna1hhaHQ4TUxGRk5nNGN3NEFiNXJqOUplN2ZUTXBZa3JrdmFtTHZKX19uYXlwNERxXzJFbWpoNW5ieHR6M1I5NGFJeUdfcVZPUTA0UQ?oc=5"
       },
       {
         "id": 8,
-        "title": "277项，水利部发布新一批节水先进成熟适用技术设备",
-        "source": "新京报",
+        "title": "咖啡渣捏成香牌乡村振兴落进掌心——浙江水利水电学院浙水红潮宣讲团把思政社会实践课堂摆进红帐篷",
+        "source": "中国教育在线",
+        "pub_date": "2026年12月31日",
+        "content": "",
+        "impact": "对水利行业发展具有积极推动作用。",
+        "full_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uMTZXQlByOVFwUUV2dFppNEJmVHhBMm1SWVEySVI5a3g2RkVjaDFRaTlMbElSbXFuekRrWUdLdXZnbzlYVHh2SzlTTGtQZzZTWUduVnpSem5aejVwb1FvS3BzY1NMUjlVVGFJ?oc=5"
+      }
+    ],
+    "水利工程": [
+      {
+        "id": 9,
+        "title": "皎漂马德岛两座水库将于2027年4月竣工",
+        "source": "缅华网",
+        "pub_date": "2026年12月31日",
+        "content": "",
+        "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+        "full_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yYVJCVktURjgzbWJWSHlxbExMMmFFWXk1X0tmLXc0dzFibEJwMTF2TEZ6ZFhERUM0dDQwV3N5MG9TRWZ0bWM2bWNmbDMxWVpzUTJXVTJB?oc=5"
+      },
+      {
+        "id": 10,
+        "title": "西藏2026年落实水利投资91.5亿元",
+        "source": "南美侨报网",
         "pub_date": "2026年12月30日",
         "content": "",
-        "impact": "有利于推进节水型社会建设，保障供水安全。",
-        "full_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FWkFFaFBDSFA5QUJqbTVLRXlWd3hWNlZ6d1RnTVN1M1NwbTE4a0ZvTG5pQVVPQ2FnWjN5LTlic3FJaVlOdXg1UF8xbG11SGotVER1QjBYYlpQbUp4cHRpb3Z0ay0?oc=5"
+        "impact": "将有效提升区域水资源调配与防洪排涝能力。",
+        "full_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0RmaThTRG5HTFh6SFJfNmtNczRCeEhjSko4NnpzZ0pDbjN4TjdydFBYOVRXMGFzRW9KcWVnUGVlWUxHZzN1SV9sazdBWjRHZ2loWV92bS1na0JRQ01ZZnFteHNIYWk0YTY5MlV6Uk44bVFIYmpMaTNINkY1MXBxbS1KR1J2RVFfTnlhRmhB?oc=5"
       }
     ],
     "政策法规": [
       {
-        "id": 9,
+        "id": 11,
+        "title": "西藏“十五五”期间将投入430亿元建设高原水网",
+        "source": "http://www.jingjiribao.cn/",
+        "pub_date": "2026年12月31日",
+        "content": "",
+        "impact": "将进一步规范水利管理秩序，推动依法治水。",
+        "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tVm1hSnFmN281ZEpCckhiX0d1aGpIWVZkZVJ2c2tWclc5bkU2OFZPQThTSEpBSlh6b2lyNV9mR2VIbjE1eWNBNGJMSUxUd3Job2xIMkh5cnRzUGJLd3lRU0pGdw?oc=5"
+      },
+      {
+        "id": 12,
         "title": "构建现代化水网 夯实水安全屏障 烟台亮出2026水利工作成绩单",
         "source": "大众网",
         "pub_date": "2026年12月30日",
         "content": "",
         "impact": "将进一步规范水利管理秩序，推动依法治水。",
         "full_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnTy1qSGFFeWdmX2NBVkdPSlVjcEtvR3lpX0l5WnJ5SkIxNkhaanRaYjJEY2FxSVhFWGlnQWtwMlBnOFJPc2tNQm5rNG9GNXVraWtlLXF5WmlyNEZIN2F1b2NiMGR6eUswRmtJblZJVmhRMFQ0MGpfekk3TQ?oc=5"
-      },
-      {
-        "id": 10,
-        "title": "湖南省水利厅召开安委会全体会议 严抓岁末年初安全防范 守牢水利安全生产底线",
-        "source": "湖南红网",
-        "pub_date": "2026年12月30日",
-        "content": "",
-        "impact": "将进一步规范水利管理秩序，推动依法治水。",
-        "full_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YNVB2VXR2MnZLSjBUeHI0ZGVoM0pXNkliTlVWdVg4UVhwVHh0NVVGYWtNOUhEdkRaQUl2RThvekxZLUJrYndZVllJeVVhVmVFNEZibndnX3V0SDVZT2ZvUHA3MA?oc=5"
-      }
-    ],
-    "综合要闻": [
-      {
-        "id": 11,
-        "title": "央地协同培育水利新质生产力 重庆数字水利技术创新中心揭牌",
-        "source": "华龙网",
-        "pub_date": "2026年12月30日",
-        "content": "",
-        "impact": "对水利行业发展具有积极推动作用。",
-        "full_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uZS1jS3B1eGhWMGlySlprUUEyT0JCVXpuN0Q2RmNGYkJKdUdlN1gwSkp6SlJMZmpTQ25KWWo5dm52dlRCd3lKdnh1WmU1VHNCRlVsemhnUVZGdU1aUDlTM1lmaGEweWtEX1NLQU5JV2QzYkhWTDdpVjB0Yw?oc=5"
-      },
-      {
-        "id": 12,
-        "title": "（经济观察）从“建工程”转向“育能力” 央地协同如何培育水利新质生产力？",
-        "source": "中国新闻网",
-        "pub_date": "2026年12月30日",
-        "content": "",
-        "impact": "对水利行业发展具有积极推动作用。",
-        "full_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00OHRtQ2xXQmJyMlM2Z3ZsblJUcXRTTlZMdmxOS1djeGtYM3Uyb05vS0ZucXE4WXZGRkE5bEpmNl9sY2xORVNRZ0tUZUZ2RGJZeDJvYnphbnZOSzI1TEpmODl4R25HTnUy?oc=5"
       }
     ],
     "水生态环境": [
       {
         "id": 13,
-        "title": "湖北召开全面推行河湖长制十周年成就新闻发布会",
-        "source": "湖北省人民政府",
-        "pub_date": "2026年12月30日",
+        "title": "笃行不怠 共护河湖",
+        "source": "中国水利",
+        "pub_date": "2026年12月31日",
         "content": "",
         "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91V0ZUNXczc3RwZXRXbnE3OHVfTUhGRDlkci1RbVNsSGw3S3dLZDFUSk1OUGVhMFlUTTU5ejB3MXQ5U19lalpUanloelpDaEM5NmFJdTVZdVAyaTFzX2tzT01PUlZzMHdOX3NIRTlCNGpzUHln?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VWThKVGd3RlV3ZE1pVEtjVThzRkYwTE12WVBxTzByeU5kVVBFd0k2UW5rVlYyYkxVN0w0LXlWVThNTmVsX3RDRkVkMURhOUI0TE9IOVB0VHlOSzBrUjk3QVBhUWhxYTJUNE1TRG94WUo3S0xwT0pz?oc=5"
       },
       {
         "id": 14,
-        "title": "全省河湖长制工作考核结果出炉 我市连续8年获优秀等次",
-        "source": "江门市人民政府",
-        "pub_date": "2026年12月30日",
+        "title": "基层河长、巡护河员、志愿者，水利部首届“河湖守护者”都有谁？",
+        "source": "新京报",
+        "pub_date": "2026年12月31日",
         "content": "",
         "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84RHFlQUV4a2xYQzJtT19mUGhpYzJyOXBNOVJKQzlmZEg0cE45NDJNdjI5dElpelI4d1BzMzFjaEczRC12eWhNbHkyVkJ4N1M0dlNvaE5Jd2hQMG5rQW0yV2xhWHZxUzAxUWRIS3FuSUFONzd3R2NtaExFZzhDSFk?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fb3NTLURoWU9HbGRJek5EVWd1R3JqRzRZN2lhMXM0Y25oTEFEMzlLT1hodWRPNm1tNEdqcm4wM01JQzFVUExLU1Z1TVFDQ3dldjREeGFBRXdXSDg2V25xdHpxRXo?oc=5"
       },
       {
         "id": 15,
-        "title": "湖北发布河湖长制十年成效3万余名河湖长解决20余万个河湖问题- 湖北日报新闻客户端",
-        "source": "湖北日报传媒集团",
-        "pub_date": "2026年12月30日",
+        "title": "9人1集体入选！水利部发布首届“河湖守护者”",
+        "source": "中国农网",
+        "pub_date": "2026年12月31日",
         "content": "",
         "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5STDI5WEtBYVpIbUxBR0ZMb3lUQk10MEhUOWQ1RHdrdWVTMl9yQV9OTGl6YTVXWDRLX1dxVzIyNFpId25lNW9iTmlIdmc0MWpUZFBnX1ZaYTU?oc=5"
-      },
-      {
-        "id": 16,
-        "title": "【专家解读】《泰安市河湖保护管理办法》",
-        "source": "泰安市人民政府",
-        "pub_date": "2026年12月30日",
-        "content": "",
-        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jVlBHNjNOWHV4QW1XWVNGSGJRS0owVHRudEQwbEhwQ3BiWWp3RHZUd1pkNDh6NUF4c3pib211STZDTHdMWkt2WDYxY0J0T0RDZDhaRGN5VzZIYlJjTE1mMUptNkRFcy1obVExRkl4Rl8?oc=5"
-      },
-      {
-        "id": 17,
-        "title": "探索设立“联合河长” 河北推动跨界河湖管护协同共治",
-        "source": "搜狐网",
-        "pub_date": "2026年12月30日",
-        "content": "",
-        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaFZIcmY1OTBMY2xkLTlOSnVreWU0RTJOc21iMjRyUjVXT3Biek9US2gyQnlwTlVGZVZaQzBJOXM1RTdFS3VacTNlY2RORXc1dTk2SHVSN0E4WEtUQ2hQOFMwcnpyVnpyQ2hIT3p6VnFQOE5xMGVlUUVRakJZN19PY2oxbjlkVXlEZERXbQ?oc=5"
-      },
-      {
-        "id": 18,
-        "title": "带头巡河履责 守护水清岸绿——阜沙镇扎实推进河长制工作",
-        "source": "static.nfnews.com",
-        "pub_date": "2026年12月30日",
-        "content": "",
-        "impact": "有助于改善水生态环境质量，维护河湖生态健康。",
-        "full_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdk1Zbm5Tek04SUM3clVFZjZGQk1DdVdxMjJrSnhJNE9hbzJZc2xUQy1LUmI5Q2ZWNWQxWU5jN1JvSXQtdDJDNS1WQVhNeWxyYkZVVzFvVG5CcFNBc3BFNTB2ZlU4N0N5aERHcXBfTEwyV2V3d0hUdTdWdEhmdXpQTEwzUQ?oc=5"
+        "full_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhekd6QXdHbjJIOEwwRDBncmhjdWJYYTNmTlpJdmVyMjVlR0Z1eURDUEF1UEcyMVFIRmtxS0pBUmxfMExuMmlva3lJc1dHX21OMFNIcENJcm42R1JQWGstWDUzR1RHS0VUN2VBeA?oc=5"
       }
     ]
   }
